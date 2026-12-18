@@ -24,9 +24,7 @@
       padding: 0;
     }
 
-    html {
-      scroll-behavior: smooth;
-    }
+    html { scroll-behavior: smooth; }
 
     body {
       font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
@@ -194,9 +192,7 @@
       transition: opacity 0.2s ease;
     }
 
-    .btn-nav-quote:hover {
-      opacity: 0.9;
-    }
+    .btn-nav-quote:hover { opacity: 0.9; }
 
     /* HERO PRINCIPAL */
     .hero {
@@ -403,6 +399,7 @@
       font-weight: 600;
     }
 
+    /* CASOS DE ÉXITO - CARRUSEL */
     .case-study-section {
       background-color: #090e14;
       color: var(--text-light);
@@ -414,6 +411,96 @@
       z-index: 2;
       max-width: 1280px;
       margin: 0 auto;
+    }
+
+    .case-carousel-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      margin-bottom: 2rem;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+    }
+
+    .case-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.55rem;
+    }
+
+    .case-tab-btn {
+      background: rgba(17, 24, 34, 0.85);
+      color: #cbd5e1;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      padding: 0.45rem 1rem;
+      border-radius: 20px;
+      font-size: 0.86rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .case-tab-btn:hover {
+      border-color: var(--accent-green);
+      color: #ffffff;
+    }
+
+    .case-tab-btn.active {
+      background: var(--accent-green);
+      color: #000000;
+      border-color: var(--accent-green);
+      font-weight: 700;
+    }
+
+    .case-carousel-nav {
+      display: flex;
+      align-items: center;
+      gap: 0.7rem;
+    }
+
+    .case-nav-btn {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      background: rgba(17, 24, 34, 0.9);
+      color: #ffffff;
+      font-size: 1.2rem;
+      line-height: 1;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .case-nav-btn:hover {
+      border-color: var(--accent-green);
+      background: var(--accent-green);
+      color: #000000;
+    }
+
+    .case-counter {
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: #e2e8f0;
+      min-width: 48px;
+      text-align: center;
+    }
+
+    .case-carousel-viewport {
+      overflow: hidden;
+      width: 100%;
+    }
+
+    .case-carousel-track {
+      display: flex;
+      transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+      will-change: transform;
+    }
+
+    .case-slide {
+      flex: 0 0 100%;
+      width: 100%;
     }
 
     .case-study-header {
@@ -492,7 +579,7 @@
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
       gap: 1.5rem;
-      margin-bottom: 2rem;
+      margin-bottom: 1.5rem;
     }
 
     .case-box {
@@ -1049,7 +1136,7 @@
       <a href="#" class="logo">DS Consultores<span class="dot">.</span></a>
       <ul class="nav-links">
         <li><a href="#servicios" data-i18n="nav.services">Qué hacemos</a></li>
-        <li><a href="#caso-claro-chile" data-i18n="nav.case">Caso Claro Chile</a></li>
+        <li><a href="#caso-claro-chile" data-i18n="nav.case">Casos de Éxito</a></li>
         <li><a href="#insights" data-i18n="nav.insights">Lo último en DS Consultores</a></li>
         <li><a href="#carreras" data-i18n="nav.careers">Trabaja con nosotros</a></li>
         <li><a href="#contacto" data-i18n="nav.contact">Contáctanos</a></li>
@@ -1077,7 +1164,7 @@
         <h1 data-i18n="hero.title">"El futuro de tu negocio se construye con decisiones inteligentes."</h1>
         <p class="subtitle" data-i18n="hero.subtitle">Together makes progress</p>
         <div class="hero-cta-group">
-          <a href="#caso-claro-chile" class="btn-primary" data-i18n="hero.ctaCase">Ver caso Claro Chile</a>
+          <a href="#caso-claro-chile" class="btn-primary" data-i18n="hero.ctaCase">Ver casos de éxito</a>
           <button type="button" class="btn-hero-secondary" data-open-modal="cotizacion" data-i18n="hero.ctaQuote">Solicitar Cotización</button>
         </div>
       </div>
@@ -1090,7 +1177,7 @@
     <div class="hero-subnav">
       <a href="#insights" data-i18n="subnav.about">Quiénes somos</a>
       <a href="#servicios" data-i18n="subnav.services">Qué hacemos</a>
-      <a href="#caso-claro-chile" data-i18n="subnav.case">Caso Claro Chile</a>
+      <a href="#caso-claro-chile" data-i18n="subnav.case">Casos de Éxito</a>
       <a href="#carreras" data-i18n="subnav.careers">Trabaja con nosotros</a>
     </div>
   </section>
@@ -1122,81 +1209,281 @@
             <h3 data-i18n="insights.c3.title">Datos, procesos y ejecución con impacto medible</h3>
             <p data-i18n="insights.c3.body">Combinamos análisis operacional, inteligencia de negocios y control de gestión para que cada decisión se respalde en información confiable. Trabajamos codo a codo con los equipos para ordenar procesos, detectar desvíos y sostener mejoras en el tiempo.</p>
           </div>
-          <div class="card-footer"><a href="#caso-claro-chile" data-i18n="insights.c3.link">Ver caso Claro Chile →</a></div>
+          <div class="card-footer"><a href="#caso-claro-chile" data-i18n="insights.c3.link">Ver casos de éxito →</a></div>
         </article>
       </div>
     </div>
   </section>
 
-  <!-- CASO DE ÉXITO CLARO CHILE Y RESULTADOS MEDIBLES -->
+  <!-- CARRUSEL DE CASOS DE ÉXITO -->
   <section id="caso-claro-chile" class="case-study-section motion-bg-host" data-motion-speed="-0.12">
     <div class="bg-motion-layer bg-motion-layer--claro" aria-hidden="true"></div>
     <div class="bg-motion-overlay bg-motion-overlay--claro" aria-hidden="true"></div>
 
     <div class="case-study-inner">
-      <div class="case-study-header">
-        <div>
-          <span class="case-badge" data-i18n="case.badge">Caso de Éxito · Telecomunicaciones &amp; Supply Chain · Chile</span>
-          <h2 class="case-study-title" data-i18n="case.title">Claro Chile: Visibilidad operacional, control de stock y BI ejecutivo</h2>
-          <p class="case-study-subtitle" data-i18n="case.subtitle">
-            Estandarización de modelos analíticos en Power BI, conciliación de datos operativos y rediseño de control de inventarios para acelerar la toma de decisiones en operaciones comerciales y logísticas.
-          </p>
+      <div class="case-carousel-toolbar">
+        <div class="case-tabs" role="tablist" aria-label="Casos de éxito">
+          <button type="button" class="case-tab-btn active" data-case-slide="0" role="tab" aria-selected="true">Claro Chile</button>
+          <button type="button" class="case-tab-btn" data-case-slide="1" role="tab" aria-selected="false">BancoEstado</button>
+          <button type="button" class="case-tab-btn" data-case-slide="2" role="tab" aria-selected="false">Aerosan</button>
+          <button type="button" class="case-tab-btn" data-case-slide="3" role="tab" aria-selected="false">Fashions Park</button>
         </div>
-        <button type="button" class="btn-hero-secondary" data-open-modal="cotizacion" data-service="Asesoría BI (Power BI)" data-i18n="case.cta">
-          Solicitar diagnóstico similar →
-        </button>
-      </div>
-
-      <div class="metrics-grid">
-        <div class="metric-card">
-          <div class="metric-value" data-target="-34" data-prefix="-" data-suffix="%">-34%</div>
-          <div class="metric-label" data-i18n="case.m1.label">Tiempo de cierre y reporting</div>
-          <div class="metric-detail" data-i18n="case.m1.detail">Consolidación automatizada de indicadores semanales y de cierre mensual.</div>
-        </div>
-
-        <div class="metric-card">
-          <div class="metric-value" data-target="22" data-prefix="+" data-suffix="%">+22%</div>
-          <div class="metric-label" data-i18n="case.m2.label">Precisión en pronóstico de demanda</div>
-          <div class="metric-detail" data-i18n="case.m2.detail">Mayor alineación entre abastecimiento, rotación de equipos y puntos de venta.</div>
-        </div>
-
-        <div class="metric-card">
-          <div class="metric-value" data-target="-19" data-prefix="-" data-suffix="%">-19%</div>
-          <div class="metric-label" data-i18n="case.m3.label">Quiebres de stock críticos</div>
-          <div class="metric-detail" data-i18n="case.m3.detail">Alertas tempranas de cobertura y reposición en zonas de alta rotación.</div>
-        </div>
-
-        <div class="metric-card">
-          <div class="metric-value" data-target="4" data-prefix="< " data-suffix=" hrs">&lt; 4 hrs</div>
-          <div class="metric-label" data-i18n="case.m4.label">Latencia de actualización de datos</div>
-          <div class="metric-detail" data-i18n="case.m4.detail">Transición desde planillas manuales diferidas a tableros trazables.</div>
+        <div class="case-carousel-nav">
+          <button type="button" class="case-nav-btn" id="casePrevBtn" aria-label="Caso anterior" data-i18n-attr="aria-label:caseCarousel.prev">‹</button>
+          <span class="case-counter" id="caseCounter">1 / 4</span>
+          <button type="button" class="case-nav-btn" id="caseNextBtn" aria-label="Caso siguiente" data-i18n-attr="aria-label:caseCarousel.next">›</button>
         </div>
       </div>
 
-      <div class="case-breakdown">
-        <div class="case-box">
-          <h3><span>01</span> <span data-i18n="case.b1.title">Desafío inicial</span></h3>
-          <p data-i18n="case.b1.body">
-            La dispersión de fuentes operativas y las planillas manuales dificultaban conciliar en tiempo oportuno el estado de inventarios, desvíos de cumplimiento y márgenes por canal, generando fricción entre áreas técnicas, comerciales y de control de gestión.
-          </p>
-        </div>
+      <div class="case-carousel-viewport">
+        <div class="case-carousel-track" id="caseTrack">
+          <!-- SLIDE 0: CLARO CHILE -->
+          <article class="case-slide">
+            <div class="case-study-header">
+              <div>
+                <span class="case-badge" data-i18n="case0.badge">Caso de Éxito · Telecomunicaciones &amp; Supply Chain · Chile</span>
+                <h2 class="case-study-title" data-i18n="case0.title">Claro Chile: Visibilidad operacional, control de stock y BI ejecutivo</h2>
+                <p class="case-study-subtitle" data-i18n="case0.subtitle">
+                  Estandarización de modelos analíticos en Power BI, conciliación de datos operativos y rediseño de control de inventarios para acelerar la toma de decisiones en operaciones comerciales y logísticas.
+                </p>
+              </div>
+              <button type="button" class="btn-hero-secondary" data-open-modal="cotizacion" data-service="Asesoría BI (Power BI)" data-i18n="case.cta">
+                Solicitar diagnóstico similar →
+              </button>
+            </div>
 
-        <div class="case-box">
-          <h3><span>02</span> <span data-i18n="case.b2.title">Solución implementada</span></h3>
-          <ul>
-            <li data-i18n="case.b2.i1">Arquitectura de modelo dimensional y medidas DAX en Power BI con reglas de negocio unificadas.</li>
-            <li data-i18n="case.b2.i2">Automatización de validaciones de calidad de datos y trazabilidad de desvíos operativos.</li>
-            <li data-i18n="case.b2.i3">Tableros gerenciales y operativos con semáforos de cobertura, rotación y SLA.</li>
-          </ul>
-        </div>
+            <div class="metrics-grid">
+              <div class="metric-card">
+                <div class="metric-value" data-target="-34" data-prefix="-" data-suffix="%">-34%</div>
+                <div class="metric-label" data-i18n="case0.m1.label">Tiempo de cierre y reporting</div>
+                <div class="metric-detail" data-i18n="case0.m1.detail">Consolidación automatizada de indicadores semanales y de cierre mensual.</div>
+              </div>
+              <div class="metric-card">
+                <div class="metric-value" data-target="22" data-prefix="+" data-suffix="%">+22%</div>
+                <div class="metric-label" data-i18n="case0.m2.label">Precisión en pronóstico de demanda</div>
+                <div class="metric-detail" data-i18n="case0.m2.detail">Mayor alineación entre abastecimiento, rotación de equipos y puntos de venta.</div>
+              </div>
+              <div class="metric-card">
+                <div class="metric-value" data-target="-19" data-prefix="-" data-suffix="%">-19%</div>
+                <div class="metric-label" data-i18n="case0.m3.label">Quiebres de stock críticos</div>
+                <div class="metric-detail" data-i18n="case0.m3.detail">Alertas tempranas de cobertura y reposición en zonas de alta rotación.</div>
+              </div>
+              <div class="metric-card">
+                <div class="metric-value" data-target="4" data-prefix="< " data-suffix=" hrs">&lt; 4 hrs</div>
+                <div class="metric-label" data-i18n="case0.m4.label">Latencia de actualización de datos</div>
+                <div class="metric-detail" data-i18n="case0.m4.detail">Transición desde planillas manuales diferidas a tableros trazables.</div>
+              </div>
+            </div>
 
-        <div class="case-box">
-          <h3><span>03</span> <span data-i18n="case.b3.title">Impacto sostenido</span></h3>
-          <ul>
-            <li data-i18n="case.b3.i1">Comités operativos enfocados en acciones correctivas y no en depuración de planillas.</li>
-            <li data-i18n="case.b3.i2">Gobernanza de indicadores adoptada por equipos locales con autonomía de lectura.</li>
-            <li data-i18n="case.b3.i3">Base analítica escalable lista para incorporar nuevas metas y unidades de control.</li>
-          </ul>
+            <div class="case-breakdown">
+              <div class="case-box">
+                <h3><span>01</span> <span data-i18n="case.b1.title">Desafío inicial</span></h3>
+                <p data-i18n="case0.b1.body">La dispersión de fuentes operativas y las planillas manuales dificultaban conciliar en tiempo oportuno el estado de inventarios, desvíos de cumplimiento y márgenes por canal.</p>
+              </div>
+              <div class="case-box">
+                <h3><span>02</span> <span data-i18n="case.b2.title">Solución implementada</span></h3>
+                <ul>
+                  <li data-i18n="case0.b2.i1">Arquitectura de modelo dimensional y medidas DAX en Power BI con reglas de negocio unificadas.</li>
+                  <li data-i18n="case0.b2.i2">Automatización de validaciones de calidad de datos y trazabilidad de desvíos operativos.</li>
+                  <li data-i18n="case0.b2.i3">Tableros gerenciales y operativos con semáforos de cobertura, rotación y SLA.</li>
+                </ul>
+              </div>
+              <div class="case-box">
+                <h3><span>03</span> <span data-i18n="case.b3.title">Impacto sostenido</span></h3>
+                <ul>
+                  <li data-i18n="case0.b3.i1">Comités operativos enfocados en acciones correctivas y no en depuración de planillas.</li>
+                  <li data-i18n="case0.b3.i2">Gobernanza de indicadores adoptada por equipos locales con autonomía de lectura.</li>
+                  <li data-i18n="case0.b3.i3">Base analítica escalable lista para incorporar nuevas metas y unidades de control.</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <!-- SLIDE 1: BANCOESTADO -->
+          <article class="case-slide">
+            <div class="case-study-header">
+              <div>
+                <span class="case-badge" data-i18n="case1.badge">Caso de Éxito · Banca &amp; Control de Gestión · Chile</span>
+                <h2 class="case-study-title" data-i18n="case1.title">BancoEstado: Gobierno de indicadores, conciliación y BI regulatorio</h2>
+                <p class="case-study-subtitle" data-i18n="case1.subtitle">
+                  Automatización de cruces operativos, estandarización de tableros de gestión y trazabilidad de desvíos para comités de riesgo, cobertura y productividad.
+                </p>
+              </div>
+              <button type="button" class="btn-hero-secondary" data-open-modal="cotizacion" data-service="Asesoría BI (Power BI)" data-i18n="case.cta">
+                Solicitar diagnóstico similar →
+              </button>
+            </div>
+
+            <div class="metrics-grid">
+              <div class="metric-card">
+                <div class="metric-value" data-target="-42" data-prefix="-" data-suffix="%">-42%</div>
+                <div class="metric-label" data-i18n="case1.m1.label">Horas de conciliación manual</div>
+                <div class="metric-detail" data-i18n="case1.m1.detail">Reglas de validación automáticas antes de publicar reportes ejecutivos.</div>
+              </div>
+              <div class="metric-card">
+                <div class="metric-value" data-target="99" data-prefix="" data-suffix="%">99%</div>
+                <div class="metric-label" data-i18n="case1.m2.label">Completitud de datos auditables</div>
+                <div class="metric-detail" data-i18n="case1.m2.detail">Trazabilidad extremo a extremo desde origen hasta tablero gerencial.</div>
+              </div>
+              <div class="metric-card">
+                <div class="metric-value" data-target="-28" data-prefix="-" data-suffix="%">-28%</div>
+                <div class="metric-label" data-i18n="case1.m3.label">Tiempo de respuesta a desvíos</div>
+                <div class="metric-detail" data-i18n="case1.m3.detail">Alertas segmentadas por zona, sucursal y línea de servicio.</div>
+              </div>
+              <div class="metric-card">
+                <div class="metric-value" data-target="3" data-prefix="x" data-suffix="">x3</div>
+                <div class="metric-label" data-i18n="case1.m4.label">Velocidad de lectura ejecutiva</div>
+                <div class="metric-detail" data-i18n="case1.m4.detail">Unificación de definiciones de control de gestión en un solo modelo.</div>
+              </div>
+            </div>
+
+            <div class="case-breakdown">
+              <div class="case-box">
+                <h3><span>01</span> <span data-i18n="case.b1.title">Desafío inicial</span></h3>
+                <p data-i18n="case1.b1.body">Múltiples archivos de control y criterios heterogéneos retrasaban el seguimiento de brechas operativas y el cierre de comités periódicos.</p>
+              </div>
+              <div class="case-box">
+                <h3><span>02</span> <span data-i18n="case.b2.title">Solución implementada</span></h3>
+                <ul>
+                  <li data-i18n="case1.b2.i1">Diccionario semántico y modelo tabular en Power BI con seguridad por rol.</li>
+                  <li data-i18n="case1.b2.i2">Controles automatizados de reconciliación y detección de anomalías.</li>
+                  <li data-i18n="case1.b2.i3">Vista ejecutiva de evolución histórica y cumplimiento de metas.</li>
+                </ul>
+              </div>
+              <div class="case-box">
+                <h3><span>03</span> <span data-i18n="case.b3.title">Impacto sostenido</span></h3>
+                <ul>
+                  <li data-i18n="case1.b3.i1">Mayor confianza en las cifras presentadas ante auditoría y jefaturas.</li>
+                  <li data-i18n="case1.b3.i2">Reducción de retrabajo en analistas de control de gestión.</li>
+                  <li data-i18n="case1.b3.i3">Estandarización replicable en nuevas iniciativas analíticas.</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <!-- SLIDE 2: AEROSAN -->
+          <article class="case-slide">
+            <div class="case-study-header">
+              <div>
+                <span class="case-badge" data-i18n="case2.badge">Caso de Éxito · Carga Aérea &amp; Logística · Chile</span>
+                <h2 class="case-study-title" data-i18n="case2.title">Aerosan: Trazabilidad de carga, tiempos de patio y KPIs logísticos</h2>
+                <p class="case-study-subtitle" data-i18n="case2.subtitle">
+                  Optimización de flujos operativos, monitoreo de tiempos de despacho y control de procesos ERP/SAP para elevar el nivel de servicio en terminales de carga.
+                </p>
+              </div>
+              <button type="button" class="btn-hero-secondary" data-open-modal="cotizacion" data-service="Asesorías logísticas" data-i18n="case.cta">
+                Solicitar diagnóstico similar →
+              </button>
+            </div>
+
+            <div class="metrics-grid">
+              <div class="metric-card">
+                <div class="metric-value" data-target="-26" data-prefix="-" data-suffix="%">-26%</div>
+                <div class="metric-label" data-i18n="case2.m1.label">Tiempos muertos en terminal</div>
+                <div class="metric-detail" data-i18n="case2.m1.detail">Detección temprana de cuellos de botella en recepción y entrega.</div>
+              </div>
+              <div class="metric-card">
+                <div class="metric-value" data-target="18" data-prefix="+" data-suffix="%">+18%</div>
+                <div class="metric-label" data-i18n="case2.m2.label">Cumplimiento de ventanas SLA</div>
+                <div class="metric-detail" data-i18n="case2.m2.detail">Coordinación más precisa entre turnos, documentación y despacho.</div>
+              </div>
+              <div class="metric-card">
+                <div class="metric-value" data-target="-31" data-prefix="-" data-suffix="%">-31%</div>
+                <div class="metric-label" data-i18n="case2.m3.label">Incidencias de trazabilidad</div>
+                <div class="metric-detail" data-i18n="case2.m3.detail">Validaciones preventivas de estados de carga y registros.</div>
+              </div>
+              <div class="metric-card">
+                <div class="metric-value" data-target="100" data-prefix="" data-suffix="%">100%</div>
+                <div class="metric-label" data-i18n="case2.m4.label">Visibilidad por turno y ruta</div>
+                <div class="metric-detail" data-i18n="case2.m4.detail">Indicadores diarios estandarizados para supervisión operativa.</div>
+              </div>
+            </div>
+
+            <div class="case-breakdown">
+              <div class="case-box">
+                <h3><span>01</span> <span data-i18n="case.b1.title">Desafío inicial</span></h3>
+                <p data-i18n="case2.b1.body">Alta exigencia horaria en carga aérea y registros fragmentados dificultaban anticipar retrasos en cadenas de frío, aduana y liberación.</p>
+              </div>
+              <div class="case-box">
+                <h3><span>02</span> <span data-i18n="case.b2.title">Solución implementada</span></h3>
+                <ul>
+                  <li data-i18n="case2.b2.i1">Diagnóstico de procesos logísticos y rediseño de puntos de control.</li>
+                  <li data-i18n="case2.b2.i2">Tableros de seguimiento de estadía, throughput y desvíos por cliente.</li>
+                  <li data-i18n="case2.b2.i3">Alineación de métricas operativas con procesos SAP y facturación.</li>
+                </ul>
+              </div>
+              <div class="case-box">
+                <h3><span>03</span> <span data-i18n="case.b3.title">Impacto sostenido</span></h3>
+                <ul>
+                  <li data-i18n="case2.b3.i1">Mayor fluidez en picos de demanda y temporadas altas.</li>
+                  <li data-i18n="case2.b3.i2">Decisiones de dotación respaldadas en carga proyectada.</li>
+                  <li data-i18n="case2.b3.i3">Cultura de mejora continua con indicadores accionables.</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <!-- SLIDE 3: FASHIONS PARK -->
+          <article class="case-slide">
+            <div class="case-study-header">
+              <div>
+                <span class="case-badge" data-i18n="case3.badge">Caso de Éxito · Retail &amp; Omnicanalidad · Chile</span>
+                <h2 class="case-study-title" data-i18n="case3.title">Fashions Park: Rotación de inventario, reposición y BI comercial</h2>
+                <p class="case-study-subtitle" data-i18n="case3.subtitle">
+                  Analítica de ventas por temporada, control de abastecimiento a tiendas y optimización de procesos ERP para proteger márgenes y disponibilidad.
+                </p>
+              </div>
+              <button type="button" class="btn-hero-secondary" data-open-modal="cotizacion" data-service="Asesoría SAP" data-i18n="case.cta">
+                Solicitar diagnóstico similar →
+              </button>
+            </div>
+
+            <div class="metrics-grid">
+              <div class="metric-card">
+                <div class="metric-value" data-target="24" data-prefix="+" data-suffix="%">+24%</div>
+                <div class="metric-label" data-i18n="case3.m1.label">Disponibilidad de tallas clave</div>
+                <div class="metric-detail" data-i18n="case3.m1.detail">Priorización de reposición según curva de venta real por local.</div>
+              </div>
+              <div class="metric-card">
+                <div class="metric-value" data-target="-21" data-prefix="-" data-suffix="%">-21%</div>
+                <div class="metric-label" data-i18n="case3.m2.label">Sobrestock de fin de campaña</div>
+                <div class="metric-detail" data-i18n="case3.m2.detail">Lectura anticipada de lentitud por categoría y región.</div>
+              </div>
+              <div class="metric-card">
+                <div class="metric-value" data-target="-38" data-prefix="-" data-suffix="%">-38%</div>
+                <div class="metric-label" data-i18n="case3.m3.label">Tiempo de armado de reportes</div>
+                <div class="metric-detail" data-i18n="case3.m3.detail">Automatización de ventas, márgenes y despachos desde ERP.</div>
+              </div>
+              <div class="metric-card">
+                <div class="metric-value" data-target="15" data-prefix="+" data-suffix="%">+15%</div>
+                <div class="metric-label" data-i18n="case3.m4.label">Eficiencia en distribución</div>
+                <div class="metric-detail" data-i18n="case3.m4.detail">Mejor balance entre centro de distribución y red de tiendas.</div>
+              </div>
+            </div>
+
+            <div class="case-breakdown">
+              <div class="case-box">
+                <h3><span>01</span> <span data-i18n="case.b1.title">Desafío inicial</span></h3>
+                <p data-i18n="case3.b1.body">La amplitud del catálogo y la velocidad de campañas requerían consolidar ventas, stock en tránsito y márgenes sin esperas entre áreas.</p>
+              </div>
+              <div class="case-box">
+                <h3><span>02</span> <span data-i18n="case.b2.title">Solución implementada</span></h3>
+                <ul>
+                  <li data-i18n="case3.b2.i1">Modelos analíticos en Power BI integrando desempeño comercial y logístico.</li>
+                  <li data-i18n="case3.b2.i2">Alertas de cobertura y quiebres para reposición ágil.</li>
+                  <li data-i18n="case3.b2.i3">Optimización de flujos operativos y soporte de procesos SAP.</li>
+                </ul>
+              </div>
+              <div class="case-box">
+                <h3><span>03</span> <span data-i18n="case.b3.title">Impacto sostenido</span></h3>
+                <ul>
+                  <li data-i18n="case3.b3.i1">Comités comerciales más rápidos en ajustes de surtido y precios.</li>
+                  <li data-i18n="case3.b3.i2">Menor presión operativa en bodegas y despachos regionales.</li>
+                  <li data-i18n="case3.b3.i3">Escalabilidad lista para nuevas colecciones y canales.</li>
+                </ul>
+              </div>
+            </div>
+          </article>
         </div>
       </div>
     </div>
@@ -1285,7 +1572,7 @@
           <ul>
             <li><a href="#insights" data-i18n="footer.col2.l1">Quiénes somos</a></li>
             <li><a href="#servicios" data-i18n="footer.col2.l2">Qué hacemos</a></li>
-            <li><a href="#caso-claro-chile" data-i18n="footer.col2.l3">Caso Claro Chile</a></li>
+            <li><a href="#caso-claro-chile" data-i18n="footer.col2.l3">Casos de Éxito</a></li>
             <li><a href="#insights" data-i18n="footer.col2.l4">Nuestra perspectiva</a></li>
             <li><a href="#carreras" data-i18n="footer.col2.l5">Alumni</a></li>
             <li><a href="#insights" data-i18n="footer.col2.l6">Eventos</a></li>
@@ -1489,25 +1776,24 @@
   </div>
 
   <script>
-    // DICCIONARIO DE TRADUCCIÓN ES / EN
     const I18N = {
       es: {
         docTitle: 'DS Consultores | Auditoría, Consultoría, Power Bi',
         langBtn: 'Chile (ES)',
         'nav.services': 'Qué hacemos',
-        'nav.case': 'Caso Claro Chile',
+        'nav.case': 'Casos de Éxito',
         'nav.insights': 'Lo último en DS Consultores',
         'nav.careers': 'Trabaja con nosotros',
         'nav.contact': 'Contáctanos',
         'nav.quote': 'Cotizar',
         'hero.title': '"El futuro de tu negocio se construye con decisiones inteligentes."',
         'hero.subtitle': 'Together makes progress',
-        'hero.ctaCase': 'Ver caso Claro Chile',
+        'hero.ctaCase': 'Ver casos de éxito',
         'hero.ctaQuote': 'Solicitar Cotización',
         'hero.imgAlt': 'David Sepúlveda - CEO de DS Consultores',
         'subnav.about': 'Quiénes somos',
         'subnav.services': 'Qué hacemos',
-        'subnav.case': 'Caso Claro Chile',
+        'subnav.case': 'Casos de Éxito',
         'subnav.careers': 'Trabaja con nosotros',
         'insights.title': 'Lo último en DS Consultores',
         'insights.c1.tag': '¿Quién es nuestro CEO?',
@@ -1519,29 +1805,85 @@
         'insights.c3.tag': 'Nuestro enfoque',
         'insights.c3.title': 'Datos, procesos y ejecución con impacto medible',
         'insights.c3.body': 'Combinamos análisis operacional, inteligencia de negocios y control de gestión para que cada decisión se respalde en información confiable. Trabajamos codo a codo con los equipos para ordenar procesos, detectar desvíos y sostener mejoras en el tiempo.',
-        'insights.c3.link': 'Ver caso Claro Chile →',
-        'case.badge': 'Caso de Éxito · Telecomunicaciones & Supply Chain · Chile',
-        'case.title': 'Claro Chile: Visibilidad operacional, control de stock y BI ejecutivo',
-        'case.subtitle': 'Estandarización de modelos analíticos en Power BI, conciliación de datos operativos y rediseño de control de inventarios para acelerar la toma de decisiones en operaciones comerciales y logísticas.',
+        'insights.c3.link': 'Ver casos de éxito →',
+        'caseCarousel.prev': 'Caso anterior',
+        'caseCarousel.next': 'Caso siguiente',
         'case.cta': 'Solicitar diagnóstico similar →',
-        'case.m1.label': 'Tiempo de cierre y reporting',
-        'case.m1.detail': 'Consolidación automatizada de indicadores semanales y de cierre mensual.',
-        'case.m2.label': 'Precisión en pronóstico de demanda',
-        'case.m2.detail': 'Mayor alineación entre abastecimiento, rotación de equipos y puntos de venta.',
-        'case.m3.label': 'Quiebres de stock críticos',
-        'case.m3.detail': 'Alertas tempranas de cobertura y reposición en zonas de alta rotación.',
-        'case.m4.label': 'Latencia de actualización de datos',
-        'case.m4.detail': 'Transición desde planillas manuales diferidas a tableros trazables.',
         'case.b1.title': 'Desafío inicial',
-        'case.b1.body': 'La dispersión de fuentes operativas y las planillas manuales dificultaban conciliar en tiempo oportuno el estado de inventarios, desvíos de cumplimiento y márgenes por canal, generando fricción entre áreas técnicas, comerciales y de control de gestión.',
         'case.b2.title': 'Solución implementada',
-        'case.b2.i1': 'Arquitectura de modelo dimensional y medidas DAX en Power BI con reglas de negocio unificadas.',
-        'case.b2.i2': 'Automatización de validaciones de calidad de datos y trazabilidad de desvíos operativos.',
-        'case.b2.i3': 'Tableros gerenciales y operativos con semáforos de cobertura, rotación y SLA.',
         'case.b3.title': 'Impacto sostenido',
-        'case.b3.i1': 'Comités operativos enfocados en acciones correctivas y no en depuración de planillas.',
-        'case.b3.i2': 'Gobernanza de indicadores adoptada por equipos locales con autonomía de lectura.',
-        'case.b3.i3': 'Base analítica escalable lista para incorporar nuevas metas y unidades de control.',
+        'case0.badge': 'Caso de Éxito · Telecomunicaciones & Supply Chain · Chile',
+        'case0.title': 'Claro Chile: Visibilidad operacional, control de stock y BI ejecutivo',
+        'case0.subtitle': 'Estandarización de modelos analíticos en Power BI, conciliación de datos operativos y rediseño de control de inventarios para acelerar la toma de decisiones en operaciones comerciales y logísticas.',
+        'case0.m1.label': 'Tiempo de cierre y reporting',
+        'case0.m1.detail': 'Consolidación automatizada de indicadores semanales y de cierre mensual.',
+        'case0.m2.label': 'Precisión en pronóstico de demanda',
+        'case0.m2.detail': 'Mayor alineación entre abastecimiento, rotación de equipos y puntos de venta.',
+        'case0.m3.label': 'Quiebres de stock críticos',
+        'case0.m3.detail': 'Alertas tempranas de cobertura y reposición en zonas de alta rotación.',
+        'case0.m4.label': 'Latencia de actualización de datos',
+        'case0.m4.detail': 'Transición desde planillas manuales diferidas a tableros trazables.',
+        'case0.b1.body': 'La dispersión de fuentes operativas y las planillas manuales dificultaban conciliar en tiempo oportuno el estado de inventarios, desvíos de cumplimiento y márgenes por canal.',
+        'case0.b2.i1': 'Arquitectura de modelo dimensional y medidas DAX en Power BI con reglas de negocio unificadas.',
+        'case0.b2.i2': 'Automatización de validaciones de calidad de datos y trazabilidad de desvíos operativos.',
+        'case0.b2.i3': 'Tableros gerenciales y operativos con semáforos de cobertura, rotación y SLA.',
+        'case0.b3.i1': 'Comités operativos enfocados en acciones correctivas y no en depuración de planillas.',
+        'case0.b3.i2': 'Gobernanza de indicadores adoptada por equipos locales con autonomía de lectura.',
+        'case0.b3.i3': 'Base analítica escalable lista para incorporar nuevas metas y unidades de control.',
+        'case1.badge': 'Caso de Éxito · Banca & Control de Gestión · Chile',
+        'case1.title': 'BancoEstado: Gobierno de indicadores, conciliación y BI regulatorio',
+        'case1.subtitle': 'Automatización de cruces operativos, estandarización de tableros de gestión y trazabilidad de desvíos para comités de riesgo, cobertura y productividad.',
+        'case1.m1.label': 'Horas de conciliación manual',
+        'case1.m1.detail': 'Reglas de validación automáticas antes de publicar reportes ejecutivos.',
+        'case1.m2.label': 'Completitud de datos auditables',
+        'case1.m2.detail': 'Trazabilidad extremo a extremo desde origen hasta tablero gerencial.',
+        'case1.m3.label': 'Tiempo de respuesta a desvíos',
+        'case1.m3.detail': 'Alertas segmentadas por zona, sucursal y línea de servicio.',
+        'case1.m4.label': 'Velocidad de lectura ejecutiva',
+        'case1.m4.detail': 'Unificación de definiciones de control de gestión en un solo modelo.',
+        'case1.b1.body': 'Múltiples archivos de control y criterios heterogéneos retrasaban el seguimiento de brechas operativas y el cierre de comités periódicos.',
+        'case1.b2.i1': 'Diccionario semántico y modelo tabular en Power BI con seguridad por rol.',
+        'case1.b2.i2': 'Controles automatizados de reconciliación y detección de anomalías.',
+        'case1.b2.i3': 'Vista ejecutiva de evolución histórica y cumplimiento de metas.',
+        'case1.b3.i1': 'Mayor confianza en las cifras presentadas ante auditoría y jefaturas.',
+        'case1.b3.i2': 'Reducción de retrabajo en analistas de control de gestión.',
+        'case1.b3.i3': 'Estandarización replicable en nuevas iniciativas analíticas.',
+        'case2.badge': 'Caso de Éxito · Carga Aérea & Logística · Chile',
+        'case2.title': 'Aerosan: Trazabilidad de carga, tiempos de patio y KPIs logísticos',
+        'case2.subtitle': 'Optimización de flujos operativos, monitoreo de tiempos de despacho y control de procesos ERP/SAP para elevar el nivel de servicio en terminales de carga.',
+        'case2.m1.label': 'Tiempos muertos en terminal',
+        'case2.m1.detail': 'Detección temprana de cuellos de botella en recepción y entrega.',
+        'case2.m2.label': 'Cumplimiento de ventanas SLA',
+        'case2.m2.detail': 'Coordinación más precisa entre turnos, documentación y despacho.',
+        'case2.m3.label': 'Incidencias de trazabilidad',
+        'case2.m3.detail': 'Validaciones preventivas de estados de carga y registros.',
+        'case2.m4.label': 'Visibilidad por turno y ruta',
+        'case2.m4.detail': 'Indicadores diarios estandarizados para supervisión operativa.',
+        'case2.b1.body': 'Alta exigencia horaria en carga aérea y registros fragmentados dificultaban anticipar retrasos en cadenas de frío, aduana y liberación.',
+        'case2.b2.i1': 'Diagnóstico de procesos logísticos y rediseño de puntos de control.',
+        'case2.b2.i2': 'Tableros de seguimiento de estadía, throughput y desvíos por cliente.',
+        'case2.b2.i3': 'Alineación de métricas operativas con procesos SAP y facturación.',
+        'case2.b3.i1': 'Mayor fluidez en picos de demanda y temporadas altas.',
+        'case2.b3.i2': 'Decisiones de dotación respaldadas en carga proyectada.',
+        'case2.b3.i3': 'Cultura de mejora continua con indicadores accionables.',
+        'case3.badge': 'Caso de Éxito · Retail & Omnicanalidad · Chile',
+        'case3.title': 'Fashions Park: Rotación de inventario, reposición y BI comercial',
+        'case3.subtitle': 'Analítica de ventas por temporada, control de abastecimiento a tiendas y optimización de procesos ERP para proteger márgenes y disponibilidad.',
+        'case3.m1.label': 'Disponibilidad de tallas clave',
+        'case3.m1.detail': 'Priorización de reposición según curva de venta real por local.',
+        'case3.m2.label': 'Sobrestock de fin de campaña',
+        'case3.m2.detail': 'Lectura anticipada de lentitud por categoría y región.',
+        'case3.m3.label': 'Tiempo de armado de reportes',
+        'case3.m3.detail': 'Automatización de ventas, márgenes y despachos desde ERP.',
+        'case3.m4.label': 'Eficiencia en distribución',
+        'case3.m4.detail': 'Mejor balance entre centro de distribución y red de tiendas.',
+        'case3.b1.body': 'La amplitud del catálogo y la velocidad de campañas requerían consolidar ventas, stock en tránsito y márgenes sin esperas entre áreas.',
+        'case3.b2.i1': 'Modelos analíticos en Power BI integrando desempeño comercial y logístico.',
+        'case3.b2.i2': 'Alertas de cobertura y quiebres para reposición ágil.',
+        'case3.b2.i3': 'Optimización de flujos operativos y soporte de procesos SAP.',
+        'case3.b3.i1': 'Comités comerciales más rápidos en ajustes de surtido y precios.',
+        'case3.b3.i2': 'Menor presión operativa en bodegas y despachos regionales.',
+        'case3.b3.i3': 'Escalabilidad lista para nuevas colecciones y canales.',
         'services.title': 'Nuestros servicios',
         'slider.prev': 'Anterior',
         'slider.next': 'Siguiente',
@@ -1568,7 +1910,7 @@
         'footer.col2.title': 'Más sobre DS Consultores',
         'footer.col2.l1': 'Quiénes somos',
         'footer.col2.l2': 'Qué hacemos',
-        'footer.col2.l3': 'Caso Claro Chile',
+        'footer.col2.l3': 'Casos de Éxito',
         'footer.col2.l4': 'Nuestra perspectiva',
         'footer.col2.l5': 'Alumni',
         'footer.col2.l6': 'Eventos',
@@ -1667,19 +2009,19 @@
         docTitle: 'DS Consultores | Audit, Consulting, Power BI',
         langBtn: 'English (EN)',
         'nav.services': 'What we do',
-        'nav.case': 'Claro Chile Case',
+        'nav.case': 'Case Studies',
         'nav.insights': 'Latest from DS Consultores',
         'nav.careers': 'Careers',
         'nav.contact': 'Contact us',
         'nav.quote': 'Get a quote',
         'hero.title': '"The future of your business is built with smart decisions."',
         'hero.subtitle': 'Together makes progress',
-        'hero.ctaCase': 'View Claro Chile case',
+        'hero.ctaCase': 'View case studies',
         'hero.ctaQuote': 'Request a Quote',
         'hero.imgAlt': 'David Sepúlveda - CEO of DS Consultores',
         'subnav.about': 'About us',
         'subnav.services': 'What we do',
-        'subnav.case': 'Claro Chile Case',
+        'subnav.case': 'Case Studies',
         'subnav.careers': 'Careers',
         'insights.title': 'Latest from DS Consultores',
         'insights.c1.tag': 'Who is our CEO?',
@@ -1691,29 +2033,85 @@
         'insights.c3.tag': 'Our approach',
         'insights.c3.title': 'Data, processes, and execution with measurable impact',
         'insights.c3.body': 'We combine operational analysis, business intelligence, and management control so every decision is backed by reliable information. We work side by side with teams to streamline processes, spot deviations, and sustain improvements over time.',
-        'insights.c3.link': 'View Claro Chile case →',
-        'case.badge': 'Case Study · Telecommunications & Supply Chain · Chile',
-        'case.title': 'Claro Chile: Operational visibility, stock control, and executive BI',
-        'case.subtitle': 'Standardization of Power BI analytical models, operational data reconciliation, and inventory control redesign to speed up commercial and logistics decision-making.',
+        'insights.c3.link': 'View case studies →',
+        'caseCarousel.prev': 'Previous case',
+        'caseCarousel.next': 'Next case',
         'case.cta': 'Request a similar assessment →',
-        'case.m1.label': 'Close & reporting cycle time',
-        'case.m1.detail': 'Automated consolidation of weekly and monthly closing KPIs.',
-        'case.m2.label': 'Demand forecast accuracy',
-        'case.m2.detail': 'Stronger alignment across supply, device turnover, and retail stores.',
-        'case.m3.label': 'Critical stockouts',
-        'case.m3.detail': 'Early coverage and replenishment alerts in high-velocity zones.',
-        'case.m4.label': 'Data refresh latency',
-        'case.m4.detail': 'Transition from delayed spreadsheets to traceable dashboards.',
         'case.b1.title': 'Initial challenge',
-        'case.b1.body': 'Scattered operational sources and manual spreadsheets made it difficult to reconcile inventory status, SLA variances, and channel margins on time, creating friction across technical, commercial, and controlling teams.',
         'case.b2.title': 'Solution implemented',
-        'case.b2.i1': 'Dimensional model architecture and DAX measures in Power BI with unified business rules.',
-        'case.b2.i2': 'Automated data quality validations and operational variance traceability.',
-        'case.b2.i3': 'Executive and operational dashboards with coverage, turnover, and SLA alerts.',
         'case.b3.title': 'Sustained impact',
-        'case.b3.i1': 'Operating committees focused on corrective actions rather than spreadsheet cleanup.',
-        'case.b3.i2': 'KPI governance adopted by local teams with self-service readability.',
-        'case.b3.i3': 'Scalable analytics foundation ready for new targets and control units.',
+        'case0.badge': 'Case Study · Telecommunications & Supply Chain · Chile',
+        'case0.title': 'Claro Chile: Operational visibility, stock control, and executive BI',
+        'case0.subtitle': 'Standardization of Power BI analytical models, operational data reconciliation, and inventory control redesign to speed up commercial and logistics decision-making.',
+        'case0.m1.label': 'Close & reporting cycle time',
+        'case0.m1.detail': 'Automated consolidation of weekly and monthly closing KPIs.',
+        'case0.m2.label': 'Demand forecast accuracy',
+        'case0.m2.detail': 'Stronger alignment across supply, device turnover, and retail stores.',
+        'case0.m3.label': 'Critical stockouts',
+        'case0.m3.detail': 'Early coverage and replenishment alerts in high-velocity zones.',
+        'case0.m4.label': 'Data refresh latency',
+        'case0.m4.detail': 'Transition from delayed spreadsheets to traceable dashboards.',
+        'case0.b1.body': 'Scattered operational sources and manual spreadsheets made it difficult to reconcile inventory status, SLA variances, and channel margins on time.',
+        'case0.b2.i1': 'Dimensional model architecture and DAX measures in Power BI with unified business rules.',
+        'case0.b2.i2': 'Automated data quality validations and operational variance traceability.',
+        'case0.b2.i3': 'Executive and operational dashboards with coverage, turnover, and SLA alerts.',
+        'case0.b3.i1': 'Operating committees focused on corrective actions rather than spreadsheet cleanup.',
+        'case0.b3.i2': 'KPI governance adopted by local teams with self-service readability.',
+        'case0.b3.i3': 'Scalable analytics foundation ready for new targets and control units.',
+        'case1.badge': 'Case Study · Banking & Management Control · Chile',
+        'case1.title': 'BancoEstado: KPI governance, reconciliation, and regulatory BI',
+        'case1.subtitle': 'Automation of operational cross-checks, standardized management dashboards, and variance traceability for risk, coverage, and productivity committees.',
+        'case1.m1.label': 'Manual reconciliation hours',
+        'case1.m1.detail': 'Automated validation rules prior to publishing executive reports.',
+        'case1.m2.label': 'Auditable data completeness',
+        'case1.m2.detail': 'End-to-end lineage from source systems to executive dashboards.',
+        'case1.m3.label': 'Variance response time',
+        'case1.m3.detail': 'Segmented alerts by region, branch, and product line.',
+        'case1.m4.label': 'Executive readout speed',
+        'case1.m4.detail': 'Unified management control definitions inside a single model.',
+        'case1.b1.body': 'Multiple control files and inconsistent criteria delayed variance tracking and periodic committee closures.',
+        'case1.b2.i1': 'Semantic dictionary and tabular Power BI model with role-based security.',
+        'case1.b2.i2': 'Automated reconciliation controls and anomaly detection.',
+        'case1.b2.i3': 'Executive view of historical trends and target attainment.',
+        'case1.b3.i1': 'Higher confidence in figures presented to audit and leadership.',
+        'case1.b3.i2': 'Reduced rework for management control analysts.',
+        'case1.b3.i3': 'Repeatable governance framework for future analytics initiatives.',
+        'case2.badge': 'Case Study · Air Cargo & Logistics · Chile',
+        'case2.title': 'Aerosan: Cargo traceability, yard turnaround, and logistics KPIs',
+        'case2.subtitle': 'Operational workflow optimization, dispatch turnaround monitoring, and ERP/SAP process control to raise service levels across cargo terminals.',
+        'case2.m1.label': 'Terminal idle time',
+        'case2.m1.detail': 'Early bottleneck detection across intake and release.',
+        'case2.m2.label': 'SLA window compliance',
+        'case2.m2.detail': 'Tighter coordination across shifts, paperwork, and dispatch.',
+        'case2.m3.label': 'Traceability incidents',
+        'case2.m3.detail': 'Preventive checks on cargo statuses and records.',
+        'case2.m4.label': 'Shift & route visibility',
+        'case2.m4.detail': 'Standardized daily KPIs for floor supervision.',
+        'case2.b1.body': 'Tight air-cargo windows and fragmented logs made it hard to anticipate cold-chain, customs, and release delays.',
+        'case2.b2.i1': 'Logistics process diagnostics and checkpoint redesign.',
+        'case2.b2.i2': 'Dwell-time, throughput, and client-variance dashboards.',
+        'case2.b2.i3': 'Alignment of operational metrics with SAP and billing flows.',
+        'case2.b3.i1': 'Smoother execution during demand spikes and peak seasons.',
+        'case2.b3.i2': 'Staffing decisions backed by projected cargo volume.',
+        'case2.b3.i3': 'Continuous improvement culture driven by actionable KPIs.',
+        'case3.badge': 'Case Study · Retail & Omnichannel · Chile',
+        'case3.title': 'Fashions Park: Inventory turnover, replenishment, and commercial BI',
+        'case3.subtitle': 'Seasonal sales analytics, store replenishment control, and ERP process optimization to protect margins and availability.',
+        'case3.m1.label': 'Key size availability',
+        'case3.m1.detail': 'Replenishment prioritized by real store sell-through curves.',
+        'case3.m2.label': 'End-of-season overstock',
+        'case3.m2.detail': 'Earlier visibility into slow movers by category and region.',
+        'case3.m3.label': 'Report assembly time',
+        'case3.m3.detail': 'Automated sales, margin, and dispatch feeds from ERP.',
+        'case3.m4.label': 'Distribution efficiency',
+        'case3.m4.detail': 'Better balance between DC capacity and store network.',
+        'case3.b1.body': 'Catalog breadth and fast campaign cycles required consolidating sales, in-transit stock, and margins without cross-team delays.',
+        'case3.b2.i1': 'Power BI analytical models unifying commercial and logistics KPIs.',
+        'case3.b2.i2': 'Coverage and stockout alerts for agile replenishment.',
+        'case3.b2.i3': 'Workflow optimization and SAP process support.',
+        'case3.b3.i1': 'Faster merchandising committees for assortment and pricing moves.',
+        'case3.b3.i2': 'Lower operational strain across warehouses and regional dispatches.',
+        'case3.b3.i3': 'Scalable setup ready for new collections and channels.',
         'services.title': 'Our services',
         'slider.prev': 'Previous',
         'slider.next': 'Next',
@@ -1740,7 +2138,7 @@
         'footer.col2.title': 'More about DS Consultores',
         'footer.col2.l1': 'About us',
         'footer.col2.l2': 'What we do',
-        'footer.col2.l3': 'Claro Chile Case',
+        'footer.col2.l3': 'Case Studies',
         'footer.col2.l4': 'Our perspective',
         'footer.col2.l5': 'Alumni',
         'footer.col2.l6': 'Events',
@@ -1913,23 +2311,18 @@
       document.documentElement.lang = currentLang;
       document.title = t('docTitle');
 
-      if (langToggleBtn) {
-        langToggleBtn.textContent = t('langBtn');
-      }
+      if (langToggleBtn) langToggleBtn.textContent = t('langBtn');
 
       document.querySelectorAll('[data-i18n]').forEach((el) => {
-        const key = el.getAttribute('data-i18n');
-        el.textContent = t(key);
+        el.textContent = t(el.getAttribute('data-i18n'));
       });
 
       document.querySelectorAll('[data-i18n-html]').forEach((el) => {
-        const key = el.getAttribute('data-i18n-html');
-        el.innerHTML = t(key);
+        el.innerHTML = t(el.getAttribute('data-i18n-html'));
       });
 
       document.querySelectorAll('[data-i18n-attr]').forEach((el) => {
-        const pairs = el.getAttribute('data-i18n-attr').split(',');
-        pairs.forEach((pair) => {
+        el.getAttribute('data-i18n-attr').split(',').forEach((pair) => {
           const [attr, key] = pair.split(':').map((s) => s.trim());
           if (attr && key) el.setAttribute(attr, t(key));
         });
@@ -1941,9 +2334,7 @@
         renderSuccessSummary(lastSubmittedPayload);
       }
 
-      try {
-        localStorage.setItem(LANG_STORAGE_KEY, currentLang);
-      } catch (_) {}
+      try { localStorage.setItem(LANG_STORAGE_KEY, currentLang); } catch (_) {}
     }
 
     if (langToggleBtn) {
@@ -1979,32 +2370,32 @@
     }
 
     // Animación de contadores en métricas medibles
+    function animateMetric(el, forceReplay = false) {
+      if (!forceReplay && el.dataset.animated === 'true') return;
+      el.dataset.animated = 'true';
+      const target = parseFloat(el.getAttribute('data-target') || '0');
+      const prefix = el.getAttribute('data-prefix') || '';
+      const suffix = el.getAttribute('data-suffix') || '';
+      const duration = 950;
+      const startTime = performance.now();
+
+      const step = (now) => {
+        const elapsed = now - startTime;
+        const progress = Math.min(elapsed / duration, 1);
+        const eased = 1 - Math.pow(1 - progress, 3);
+        const currentVal = Math.round(target * eased);
+        el.textContent = `${prefix}${Math.abs(currentVal)}${suffix}`;
+        if (progress < 1) {
+          requestAnimationFrame(step);
+        } else {
+          el.textContent = `${prefix}${Math.abs(target)}${suffix}`;
+        }
+      };
+      requestAnimationFrame(step);
+    }
+
     const metricEls = document.querySelectorAll('.metric-value[data-target]');
     if (metricEls.length) {
-      const animateMetric = (el) => {
-        if (el.dataset.animated === 'true') return;
-        el.dataset.animated = 'true';
-        const target = parseFloat(el.getAttribute('data-target') || '0');
-        const prefix = el.getAttribute('data-prefix') || '';
-        const suffix = el.getAttribute('data-suffix') || '';
-        const duration = 1100;
-        const startTime = performance.now();
-
-        const step = (now) => {
-          const elapsed = now - startTime;
-          const progress = Math.min(elapsed / duration, 1);
-          const eased = 1 - Math.pow(1 - progress, 3);
-          const currentVal = Math.round(target * eased);
-          el.textContent = `${prefix}${Math.abs(currentVal)}${suffix}`;
-          if (progress < 1) {
-            requestAnimationFrame(step);
-          } else {
-            el.textContent = `${prefix}${Math.abs(target)}${suffix}`;
-          }
-        };
-        requestAnimationFrame(step);
-      };
-
       if ('IntersectionObserver' in window) {
         const observer = new IntersectionObserver((entries) => {
           entries.forEach((entry) => {
@@ -2013,13 +2404,50 @@
               observer.unobserve(entry.target);
             }
           });
-        }, { threshold: 0.25 });
+        }, { threshold: 0.2 });
 
         metricEls.forEach((el) => observer.observe(el));
       } else {
-        metricEls.forEach(animateMetric);
+        metricEls.forEach((el) => animateMetric(el));
       }
     }
+
+    // Carrusel de Casos de Éxito (Claro Chile, BancoEstado, Aerosan, Fashions Park)
+    const caseTrack = document.getElementById('caseTrack');
+    const caseSlides = caseTrack ? Array.from(caseTrack.querySelectorAll('.case-slide')) : [];
+    const caseTabs = Array.from(document.querySelectorAll('.case-tab-btn'));
+    const caseCounter = document.getElementById('caseCounter');
+    const casePrevBtn = document.getElementById('casePrevBtn');
+    const caseNextBtn = document.getElementById('caseNextBtn');
+    let currentCaseSlide = 0;
+
+    function goToCaseSlide(index) {
+      if (!caseSlides.length || !caseTrack) return;
+      currentCaseSlide = ((index % caseSlides.length) + caseSlides.length) % caseSlides.length;
+      caseTrack.style.transform = `translate3d(-${currentCaseSlide * 100}%, 0, 0)`;
+
+      caseTabs.forEach((btn, i) => {
+        const active = i === currentCaseSlide;
+        btn.classList.toggle('active', active);
+        btn.setAttribute('aria-selected', String(active));
+      });
+
+      if (caseCounter) {
+        caseCounter.textContent = `${currentCaseSlide + 1} / ${caseSlides.length}`;
+      }
+
+      if (!prefersReducedMotion) {
+        caseSlides[currentCaseSlide].querySelectorAll('.metric-value[data-target]').forEach((el) => {
+          animateMetric(el, true);
+        });
+      }
+    }
+
+    caseTabs.forEach((btn) => {
+      btn.addEventListener('click', () => goToCaseSlide(Number(btn.dataset.caseSlide)));
+    });
+    if (casePrevBtn) casePrevBtn.addEventListener('click', () => goToCaseSlide(currentCaseSlide - 1));
+    if (caseNextBtn) caseNextBtn.addEventListener('click', () => goToCaseSlide(currentCaseSlide + 1));
 
     // Carrusel de servicios
     const boxes = document.querySelectorAll('.service-box');
@@ -2030,9 +2458,7 @@
       if (!boxes.length) return;
       current = ((index % boxes.length) + boxes.length) % boxes.length;
       boxes.forEach((box, i) => box.classList.toggle('active', i === current));
-      if (counter) {
-        counter.textContent = `${current + 1} / ${boxes.length}`;
-      }
+      if (counter) counter.textContent = `${current + 1} / ${boxes.length}`;
     }
 
     const prevBtn = document.getElementById('prevBtn');
@@ -2069,11 +2495,9 @@
         if (companyLabel) companyLabel.textContent = t('form.companyLabel');
         if (companyInput) companyInput.placeholder = t('form.companyPh');
         if (companyError) companyError.textContent = t('form.companyErr');
-
         if (vacancyFieldGroup) vacancyFieldGroup.style.display = 'none';
         if (serviceFieldGroup) serviceFieldGroup.style.display = 'flex';
         if (budgetFieldGroup) budgetFieldGroup.style.display = 'flex';
-
         if (detailsLabel) detailsLabel.textContent = t('form.detailsLabel');
         if (projectDetails) projectDetails.placeholder = t('form.detailsPh');
         if (detailsError) detailsError.textContent = t('form.detailsErr');
@@ -2084,11 +2508,9 @@
         if (companyLabel) companyLabel.textContent = t('form.companyLabel');
         if (companyInput) companyInput.placeholder = t('form.companyPh');
         if (companyError) companyError.textContent = t('form.companyErr');
-
         if (vacancyFieldGroup) vacancyFieldGroup.style.display = 'none';
         if (serviceFieldGroup) serviceFieldGroup.style.display = 'none';
         if (budgetFieldGroup) budgetFieldGroup.style.display = 'none';
-
         if (detailsLabel) detailsLabel.textContent = t('form.detailsLabel');
         if (projectDetails) projectDetails.placeholder = t('form.detailsPh');
         if (detailsError) detailsError.textContent = t('form.detailsErr');
@@ -2099,11 +2521,9 @@
         if (companyLabel) companyLabel.textContent = t('form.linkedinLabel');
         if (companyInput) companyInput.placeholder = t('form.linkedinPh');
         if (companyError) companyError.textContent = t('form.linkedinErr');
-
         if (vacancyFieldGroup) vacancyFieldGroup.style.display = 'flex';
         if (serviceFieldGroup) serviceFieldGroup.style.display = 'none';
         if (budgetFieldGroup) budgetFieldGroup.style.display = 'none';
-
         if (detailsLabel) detailsLabel.textContent = t('form.appDetailsLabel');
         if (projectDetails) projectDetails.placeholder = t('form.appDetailsPh');
         if (detailsError) detailsError.textContent = t('form.appDetailsErr');
@@ -2112,10 +2532,7 @@
 
       if (options.service && serviceSelect) serviceSelect.value = options.service;
       if (options.vacancy && vacancySelect) vacancySelect.value = options.vacancy;
-
-      if (!options.preserveValues) {
-        clearValidationErrors();
-      }
+      if (!options.preserveValues) clearValidationErrors();
     }
 
     function openModal(mode = 'cotizacion', options = {}) {
@@ -2230,36 +2647,13 @@
         const budgetRange = document.getElementById('budgetRange');
         const privacyConsent = document.getElementById('privacyConsent');
 
-        if (!fullName || !fullName.value.trim()) {
-          markFieldInvalid(fullName);
-          isValid = false;
-        }
-
+        if (!fullName || !fullName.value.trim()) { markFieldInvalid(fullName); isValid = false; }
         const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-        if (!corpEmail || !emailRegex.test(corpEmail.value.trim())) {
-          markFieldInvalid(corpEmail);
-          isValid = false;
-        }
-
-        if (!companyInput || !companyInput.value.trim()) {
-          markFieldInvalid(companyInput);
-          isValid = false;
-        }
-
-        if (currentMode === 'cotizacion' && (!serviceSelect || !serviceSelect.value)) {
-          markFieldInvalid(serviceSelect);
-          isValid = false;
-        }
-
-        if (currentMode === 'postulacion' && (!vacancySelect || !vacancySelect.value)) {
-          markFieldInvalid(vacancySelect);
-          isValid = false;
-        }
-
-        if (!projectDetails || !projectDetails.value.trim()) {
-          markFieldInvalid(projectDetails);
-          isValid = false;
-        }
+        if (!corpEmail || !emailRegex.test(corpEmail.value.trim())) { markFieldInvalid(corpEmail); isValid = false; }
+        if (!companyInput || !companyInput.value.trim()) { markFieldInvalid(companyInput); isValid = false; }
+        if (currentMode === 'cotizacion' && (!serviceSelect || !serviceSelect.value)) { markFieldInvalid(serviceSelect); isValid = false; }
+        if (currentMode === 'postulacion' && (!vacancySelect || !vacancySelect.value)) { markFieldInvalid(vacancySelect); isValid = false; }
+        if (!projectDetails || !projectDetails.value.trim()) { markFieldInvalid(projectDetails); isValid = false; }
 
         if (!privacyConsent || !privacyConsent.checked) {
           const consentError = document.getElementById('consentError');
@@ -2273,12 +2667,7 @@
         const isCotizacion = currentMode === 'cotizacion';
         const isPostulacion = currentMode === 'postulacion';
 
-        const tipoLabel = isCotizacion
-          ? 'Cotización'
-          : isPostulacion
-            ? 'Postulación Vacante'
-            : 'Contacto General';
-
+        const tipoLabel = isCotizacion ? 'Cotización' : isPostulacion ? 'Postulación Vacante' : 'Contacto General';
         const selectedService = isCotizacion && serviceSelect ? serviceSelect.value : tipoLabel;
         const selectedVacancy = isPostulacion && vacancySelect ? vacancySelect.value : 'No aplica';
         const selectedBudget = isCotizacion && budgetRange && budgetRange.value ? budgetRange.value : 'No especificado';
@@ -2307,13 +2696,9 @@
         }
 
         try {
-          if (isCotizacion) {
-            await sendQuoteToGoogleSheets(payload);
-          }
-
+          if (isCotizacion) await sendQuoteToGoogleSheets(payload);
           lastSubmittedPayload = payload;
           renderSuccessSummary(payload);
-
           form.style.display = 'none';
           if (vacanciesPanel) vacanciesPanel.classList.remove('active');
           if (successState) successState.classList.add('visible');
@@ -2329,7 +2714,6 @@
       });
     }
 
-    // Cargar idioma guardado (si existe)
     try {
       const savedLang = localStorage.getItem(LANG_STORAGE_KEY);
       if (savedLang === 'en' || savedLang === 'es') {
