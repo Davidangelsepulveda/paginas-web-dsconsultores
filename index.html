@@ -92,15 +92,9 @@
     }
 
     @keyframes bgDrift {
-      0% {
-        transform: translate3d(-2%, -1.5%, 0) scale(1.04);
-      }
-      50% {
-        transform: translate3d(1.5%, 1.5%, 0) scale(1.1);
-      }
-      100% {
-        transform: translate3d(2.5%, -1%, 0) scale(1.06);
-      }
+      0% { transform: translate3d(-2%, -1.5%, 0) scale(1.04); }
+      50% { transform: translate3d(1.5%, 1.5%, 0) scale(1.1); }
+      100% { transform: translate3d(2.5%, -1%, 0) scale(1.06); }
     }
 
     @media (prefers-reduced-motion: reduce) {
@@ -127,6 +121,7 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
+      gap: 1rem;
     }
 
     .logo {
@@ -135,6 +130,7 @@
       letter-spacing: -0.5px;
       display: flex;
       align-items: center;
+      white-space: nowrap;
     }
 
     .logo span.dot {
@@ -159,7 +155,7 @@
 
     .nav-actions {
       display: flex;
-      gap: 1rem;
+      gap: 0.75rem;
       align-items: center;
       font-size: 0.9rem;
       color: var(--text-muted);
@@ -167,10 +163,22 @@
 
     .location-pill {
       border: 1px solid #333;
-      padding: 0.3rem 0.75rem;
+      background: #141414;
+      padding: 0.35rem 0.85rem;
       border-radius: 20px;
       font-size: 0.85rem;
       color: #e0e0e0;
+      cursor: pointer;
+      font-family: inherit;
+      font-weight: 600;
+      white-space: nowrap;
+      transition: border-color 0.2s ease, color 0.2s ease, background-color 0.2s ease;
+    }
+
+    .location-pill:hover {
+      border-color: var(--accent-green);
+      color: #ffffff;
+      background: #1c1f16;
     }
 
     .btn-nav-quote {
@@ -182,6 +190,7 @@
       font-weight: 700;
       font-size: 0.85rem;
       cursor: pointer;
+      white-space: nowrap;
       transition: opacity 0.2s ease;
     }
 
@@ -224,9 +233,7 @@
       z-index: 2;
     }
 
-    .hero-content {
-      width: 100%;
-    }
+    .hero-content { width: 100%; }
 
     .hero h1 {
       font-size: clamp(2.35rem, 4.6vw, 3.85rem);
@@ -291,9 +298,7 @@
       transition: background 0.3s ease;
     }
 
-    .btn-primary:hover {
-      background-color: var(--accent-blue-hover);
-    }
+    .btn-primary:hover { background-color: var(--accent-blue-hover); }
 
     .btn-hero-secondary {
       display: inline-block;
@@ -332,14 +337,9 @@
       transition: color 0.2s;
     }
 
-    .hero-subnav a:hover {
-      color: var(--accent-green);
-    }
+    .hero-subnav a:hover { color: var(--accent-green); }
 
-    /* SECCIONES GENERALES */
-    section {
-      padding: 5rem 2rem;
-    }
+    section { padding: 5rem 2rem; }
 
     .container {
       max-width: 1280px;
@@ -353,7 +353,6 @@
       color: var(--text-dark);
     }
 
-    /* LO ÚLTIMO EN DS CONSULTORES */
     .insights-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -404,7 +403,6 @@
       font-weight: 600;
     }
 
-    /* CASO DE ÉXITO CLARO CHILE Y RESULTADOS MEDIBLES */
     .case-study-section {
       background-color: #090e14;
       color: var(--text-light);
@@ -531,10 +529,7 @@
       gap: 0.45rem;
     }
 
-    /* NUESTROS SERVICIOS */
-    .services-section {
-      background-color: var(--bg-gray);
-    }
+    .services-section { background-color: var(--bg-gray); }
 
     .services-header {
       display: flex;
@@ -545,9 +540,7 @@
       margin-bottom: 2.5rem;
     }
 
-    .services-header .section-title {
-      margin-bottom: 0;
-    }
+    .services-header .section-title { margin-bottom: 0; }
 
     .slider-controls {
       display: flex;
@@ -590,9 +583,7 @@
       transition: border-color 0.25s ease;
     }
 
-    .service-box.active {
-      border-color: var(--accent-green);
-    }
+    .service-box.active { border-color: var(--accent-green); }
 
     .service-box h3 {
       font-size: 1.4rem;
@@ -619,18 +610,10 @@
       padding: 0;
     }
 
-    .link-arrow:hover {
-      color: var(--accent-green);
-    }
+    .link-arrow:hover { color: var(--accent-green); }
 
-    /* CARRERA EN DS CONSULTORES */
-    .careers {
-      background-color: var(--bg-light);
-    }
-
-    .careers-box {
-      max-width: 820px;
-    }
+    .careers { background-color: var(--bg-light); }
+    .careers-box { max-width: 820px; }
 
     .careers-label {
       text-transform: uppercase;
@@ -675,7 +658,6 @@
       color: var(--text-light);
     }
 
-    /* FOOTER */
     footer {
       background-color: var(--bg-dark);
       color: var(--text-muted);
@@ -698,13 +680,8 @@
       margin-bottom: 1.2rem;
     }
 
-    .footer-col ul {
-      list-style: none;
-    }
-
-    .footer-col ul li {
-      margin-bottom: 0.65rem;
-    }
+    .footer-col ul { list-style: none; }
+    .footer-col ul li { margin-bottom: 0.65rem; }
 
     .footer-col ul a:hover,
     .footer-col ul button:hover {
@@ -730,9 +707,7 @@
       color: #ccc;
     }
 
-    .legal-links a:hover {
-      text-decoration: underline;
-    }
+    .legal-links a:hover { text-decoration: underline; }
 
     .legal-text {
       font-size: 0.8rem;
@@ -740,7 +715,7 @@
       color: #888;
     }
 
-    /* MODAL DE CONTACTO, COTIZACIÓN Y VACANTES */
+    /* MODAL */
     .modal-backdrop {
       position: fixed;
       inset: 0;
@@ -753,9 +728,7 @@
       z-index: 2000;
     }
 
-    .modal-backdrop.open {
-      display: flex;
-    }
+    .modal-backdrop.open { display: flex; }
 
     .modal-dialog {
       background: #ffffff;
@@ -772,14 +745,8 @@
     }
 
     @keyframes modalFadeIn {
-      from {
-        opacity: 0;
-        transform: translateY(12px);
-      }
-      to {
-        opacity: 1;
-        transform: translateY(0);
-      }
+      from { opacity: 0; transform: translateY(12px); }
+      to { opacity: 1; transform: translateY(0); }
     }
 
     .modal-header {
@@ -823,11 +790,8 @@
       transition: background 0.2s;
     }
 
-    .modal-close:hover {
-      background: #e0e0e0;
-    }
+    .modal-close:hover { background: #e0e0e0; }
 
-    /* PESTAÑAS DEL MODAL */
     .modal-tabs {
       display: flex;
       flex-wrap: wrap;
@@ -853,14 +817,8 @@
       border-bottom-color: var(--accent-green);
     }
 
-    /* LISTA DE VACANTES EN PESTAÑA */
-    .vacancies-panel {
-      display: none;
-    }
-
-    .vacancies-panel.active {
-      display: block;
-    }
+    .vacancies-panel { display: none; }
+    .vacancies-panel.active { display: block; }
 
     .vacancies-intro {
       font-size: 0.92rem;
@@ -940,11 +898,8 @@
       transition: opacity 0.2s;
     }
 
-    .btn-apply:hover {
-      opacity: 0.9;
-    }
+    .btn-apply:hover { opacity: 0.9; }
 
-    /* CAMPOS DEL FORMULARIO */
     .form-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -957,9 +912,7 @@
       margin-bottom: 1rem;
     }
 
-    .form-group.full {
-      grid-column: 1 / -1;
-    }
+    .form-group.full { grid-column: 1 / -1; }
 
     .form-group label {
       font-size: 0.85rem;
@@ -992,9 +945,7 @@
 
     .form-group input.invalid,
     .form-group select.invalid,
-    .form-group textarea.invalid {
-      border-color: #d93025;
-    }
+    .form-group textarea.invalid { border-color: #d93025; }
 
     .error-msg {
       color: #d93025;
@@ -1003,9 +954,7 @@
       display: none;
     }
 
-    .form-group.has-error .error-msg {
-      display: block;
-    }
+    .form-group.has-error .error-msg { display: block; }
 
     .checkbox-row {
       display: flex;
@@ -1038,20 +987,15 @@
       cursor: pointer;
     }
 
-    .btn-cancel:hover {
-      background: #e4e4e4;
-    }
+    .btn-cancel:hover { background: #e4e4e4; }
 
-    /* ESTADO DE ÉXITO */
     .success-state {
       display: none;
       text-align: center;
       padding: 1.5rem 0.5rem;
     }
 
-    .success-state.visible {
-      display: block;
-    }
+    .success-state.visible { display: block; }
 
     .success-badge {
       width: 56px;
@@ -1083,9 +1027,7 @@
         gap: 2rem;
       }
 
-      .hero-image {
-        justify-content: center;
-      }
+      .hero-image { justify-content: center; }
 
       .hero-image img {
         max-width: 440px;
@@ -1094,12 +1036,8 @@
     }
 
     @media (max-width: 768px) {
-      .nav-links {
-        display: none;
-      }
-      .form-grid {
-        grid-template-columns: 1fr;
-      }
+      .nav-links { display: none; }
+      .form-grid { grid-template-columns: 1fr; }
     }
   </style>
 </head>
@@ -1110,15 +1048,21 @@
     <div class="nav-container">
       <a href="#" class="logo">DS Consultores<span class="dot">.</span></a>
       <ul class="nav-links">
-        <li><a href="#servicios">Qué hacemos</a></li>
-        <li><a href="#caso-claro-chile">Caso Claro Chile</a></li>
-        <li><a href="#insights">Lo último en DS Consultores</a></li>
-        <li><a href="#carreras">Trabaja con nosotros</a></li>
-        <li><a href="#contacto">Contáctanos</a></li>
+        <li><a href="#servicios" data-i18n="nav.services">Qué hacemos</a></li>
+        <li><a href="#caso-claro-chile" data-i18n="nav.case">Caso Claro Chile</a></li>
+        <li><a href="#insights" data-i18n="nav.insights">Lo último en DS Consultores</a></li>
+        <li><a href="#carreras" data-i18n="nav.careers">Trabaja con nosotros</a></li>
+        <li><a href="#contacto" data-i18n="nav.contact">Contáctanos</a></li>
       </ul>
       <div class="nav-actions">
-        <span class="location-pill">Chile (ES)</span>
-        <button type="button" class="btn-nav-quote" data-open-modal="cotizacion">Cotizar</button>
+        <button
+          type="button"
+          class="location-pill"
+          id="langToggleBtn"
+          aria-label="Cambiar idioma entre español e inglés"
+          title="Switch language / Cambiar idioma"
+        >Chile (ES)</button>
+        <button type="button" class="btn-nav-quote" data-open-modal="cotizacion" data-i18n="nav.quote">Cotizar</button>
       </div>
     </div>
   </header>
@@ -1130,55 +1074,55 @@
 
     <div class="hero-main">
       <div class="hero-content">
-        <h1>"El futuro de tu negocio se construye con decisiones inteligentes."</h1>
-        <p class="subtitle">Together makes progress</p>
+        <h1 data-i18n="hero.title">"El futuro de tu negocio se construye con decisiones inteligentes."</h1>
+        <p class="subtitle" data-i18n="hero.subtitle">Together makes progress</p>
         <div class="hero-cta-group">
-          <a href="#caso-claro-chile" class="btn-primary">Ver caso Claro Chile</a>
-          <button type="button" class="btn-hero-secondary" data-open-modal="cotizacion">Solicitar Cotización</button>
+          <a href="#caso-claro-chile" class="btn-primary" data-i18n="hero.ctaCase">Ver caso Claro Chile</a>
+          <button type="button" class="btn-hero-secondary" data-open-modal="cotizacion" data-i18n="hero.ctaQuote">Solicitar Cotización</button>
         </div>
       </div>
 
       <div class="hero-image">
-        <img src="foto pagina web.png" alt="David Sepúlveda - CEO de DS Consultores">
+        <img src="WhatsApp Image 2026-12-17 at 8.04.28 PM.jpeg" alt="David Sepúlveda - CEO de DS Consultores" data-i18n-attr="alt:hero.imgAlt">
       </div>
     </div>
 
     <div class="hero-subnav">
-      <a href="#insights">Quiénes somos</a>
-      <a href="#servicios">Qué hacemos</a>
-      <a href="#caso-claro-chile">Caso Claro Chile</a>
-      <a href="#carreras">Trabaja con nosotros</a>
+      <a href="#insights" data-i18n="subnav.about">Quiénes somos</a>
+      <a href="#servicios" data-i18n="subnav.services">Qué hacemos</a>
+      <a href="#caso-claro-chile" data-i18n="subnav.case">Caso Claro Chile</a>
+      <a href="#carreras" data-i18n="subnav.careers">Trabaja con nosotros</a>
     </div>
   </section>
 
   <!-- LO ÚLTIMO EN DS CONSULTORES -->
   <section id="insights">
     <div class="container">
-      <h2 class="section-title">Lo último en DS Consultores</h2>
+      <h2 class="section-title" data-i18n="insights.title">Lo último en DS Consultores</h2>
       <div class="insights-grid">
         <article class="card">
           <div>
-            <span class="card-tag">¿Quién es nuestro CEO?</span>
-            <h3>David Sepúlveda — CEO &amp; Fundador</h3>
-            <p>Ejecutivo especialista en Gestión de Operaciones, Control de Gestión y Business Intelligence, con amplia experiencia liderando procesos críticos y transformación analítica en empresas de logística, banca, retail y consultoría. Como CEO de DS Consultores, impulsa una filosofía de trabajo basada en datos, excelencia operacional y mejora continua, ayudando a las empresas a convertir información compleja en decisiones estratégicas de alto impacto.</p>
+            <span class="card-tag" data-i18n="insights.c1.tag">¿Quién es nuestro CEO?</span>
+            <h3 data-i18n="insights.c1.title">David Sepúlveda — CEO &amp; Fundador</h3>
+            <p data-i18n="insights.c1.body">Ejecutivo especialista en Gestión de Operaciones, Control de Gestión y Business Intelligence, con amplia experiencia liderando procesos críticos y transformación analítica en empresas de logística, banca, retail y consultoría. Como CEO de DS Consultores, impulsa una filosofía de trabajo basada en datos, excelencia operacional y mejora continua, ayudando a las empresas a convertir información compleja en decisiones estratégicas de alto impacto.</p>
           </div>
         </article>
 
         <article class="card">
           <div>
-            <span class="card-tag">Historia DS Consultores</span>
-            <h3>Nuestra Historia: Innovación y estrategia desde 2024</h3>
-            <p>Fundada en 2024, DS Consultores nació con el propósito de transformar la manera en que las empresas gestionan sus operaciones y aprovechan sus datos. Lo que comenzó como una iniciativa enfocada en aportar claridad analítica y rigor operacional, evolucionó rápidamente hacia una firma integral de consultoría en Business Intelligence, optimización logística, soluciones SAP y atracción de talento, acompañando a organizaciones en su camino hacia la eficiencia y el crecimiento sostenible.</p>
+            <span class="card-tag" data-i18n="insights.c2.tag">Historia DS Consultores</span>
+            <h3 data-i18n="insights.c2.title">Nuestra Historia: Innovación y estrategia desde 2024</h3>
+            <p data-i18n="insights.c2.body">Fundada en 2024, DS Consultores nació con el propósito de transformar la manera en que las empresas gestionan sus operaciones y aprovechan sus datos. Lo que comenzó como una iniciativa enfocada en aportar claridad analítica y rigor operacional, evolucionó rápidamente hacia una firma integral de consultoría en Business Intelligence, optimización logística, soluciones SAP y atracción de talento, acompañando a organizaciones en su camino hacia la eficiencia y el crecimiento sostenible.</p>
           </div>
         </article>
 
         <article class="card">
           <div>
-            <span class="card-tag">Nuestro enfoque</span>
-            <h3>Datos, procesos y ejecución con impacto medible</h3>
-            <p>Combinamos análisis operacional, inteligencia de negocios y control de gestión para que cada decisión se respalde en información confiable. Trabajamos codo a codo con los equipos para ordenar procesos, detectar desvíos y sostener mejoras en el tiempo.</p>
+            <span class="card-tag" data-i18n="insights.c3.tag">Nuestro enfoque</span>
+            <h3 data-i18n="insights.c3.title">Datos, procesos y ejecución con impacto medible</h3>
+            <p data-i18n="insights.c3.body">Combinamos análisis operacional, inteligencia de negocios y control de gestión para que cada decisión se respalde en información confiable. Trabajamos codo a codo con los equipos para ordenar procesos, detectar desvíos y sostener mejoras en el tiempo.</p>
           </div>
-          <div class="card-footer"><a href="#caso-claro-chile">Ver caso Claro Chile →</a></div>
+          <div class="card-footer"><a href="#caso-claro-chile" data-i18n="insights.c3.link">Ver caso Claro Chile →</a></div>
         </article>
       </div>
     </div>
@@ -1192,13 +1136,13 @@
     <div class="case-study-inner">
       <div class="case-study-header">
         <div>
-          <span class="case-badge">Caso de Éxito · Telecomunicaciones &amp; Supply Chain · Chile</span>
-          <h2 class="case-study-title">Claro Chile: Visibilidad operacional, control de stock y BI ejecutivo</h2>
-          <p class="case-study-subtitle">
+          <span class="case-badge" data-i18n="case.badge">Caso de Éxito · Telecomunicaciones &amp; Supply Chain · Chile</span>
+          <h2 class="case-study-title" data-i18n="case.title">Claro Chile: Visibilidad operacional, control de stock y BI ejecutivo</h2>
+          <p class="case-study-subtitle" data-i18n="case.subtitle">
             Estandarización de modelos analíticos en Power BI, conciliación de datos operativos y rediseño de control de inventarios para acelerar la toma de decisiones en operaciones comerciales y logísticas.
           </p>
         </div>
-        <button type="button" class="btn-hero-secondary" data-open-modal="cotizacion" data-service="Asesoría BI (Power BI)">
+        <button type="button" class="btn-hero-secondary" data-open-modal="cotizacion" data-service="Asesoría BI (Power BI)" data-i18n="case.cta">
           Solicitar diagnóstico similar →
         </button>
       </div>
@@ -1206,52 +1150,52 @@
       <div class="metrics-grid">
         <div class="metric-card">
           <div class="metric-value" data-target="-34" data-prefix="-" data-suffix="%">-34%</div>
-          <div class="metric-label">Tiempo de cierre y reporting</div>
-          <div class="metric-detail">Consolidación automatizada de indicadores semanales y de cierre mensual.</div>
+          <div class="metric-label" data-i18n="case.m1.label">Tiempo de cierre y reporting</div>
+          <div class="metric-detail" data-i18n="case.m1.detail">Consolidación automatizada de indicadores semanales y de cierre mensual.</div>
         </div>
 
         <div class="metric-card">
           <div class="metric-value" data-target="22" data-prefix="+" data-suffix="%">+22%</div>
-          <div class="metric-label">Precisión en pronóstico de demanda</div>
-          <div class="metric-detail">Mayor alineación entre abastecimiento, rotación de equipos y puntos de venta.</div>
+          <div class="metric-label" data-i18n="case.m2.label">Precisión en pronóstico de demanda</div>
+          <div class="metric-detail" data-i18n="case.m2.detail">Mayor alineación entre abastecimiento, rotación de equipos y puntos de venta.</div>
         </div>
 
         <div class="metric-card">
           <div class="metric-value" data-target="-19" data-prefix="-" data-suffix="%">-19%</div>
-          <div class="metric-label">Quiebres de stock críticos</div>
-          <div class="metric-detail">Alertas tempranas de cobertura y reposición en zonas de alta rotación.</div>
+          <div class="metric-label" data-i18n="case.m3.label">Quiebres de stock críticos</div>
+          <div class="metric-detail" data-i18n="case.m3.detail">Alertas tempranas de cobertura y reposición en zonas de alta rotación.</div>
         </div>
 
         <div class="metric-card">
           <div class="metric-value" data-target="4" data-prefix="< " data-suffix=" hrs">&lt; 4 hrs</div>
-          <div class="metric-label">Latencia de actualización de datos</div>
-          <div class="metric-detail">Transición desde planillas manuales diferidas a tableros trazables.</div>
+          <div class="metric-label" data-i18n="case.m4.label">Latencia de actualización de datos</div>
+          <div class="metric-detail" data-i18n="case.m4.detail">Transición desde planillas manuales diferidas a tableros trazables.</div>
         </div>
       </div>
 
       <div class="case-breakdown">
         <div class="case-box">
-          <h3><span>01</span> Desafío inicial</h3>
-          <p>
+          <h3><span>01</span> <span data-i18n="case.b1.title">Desafío inicial</span></h3>
+          <p data-i18n="case.b1.body">
             La dispersión de fuentes operativas y las planillas manuales dificultaban conciliar en tiempo oportuno el estado de inventarios, desvíos de cumplimiento y márgenes por canal, generando fricción entre áreas técnicas, comerciales y de control de gestión.
           </p>
         </div>
 
         <div class="case-box">
-          <h3><span>02</span> Solución implementada</h3>
+          <h3><span>02</span> <span data-i18n="case.b2.title">Solución implementada</span></h3>
           <ul>
-            <li>Arquitectura de modelo dimensional y medidas DAX en Power BI con reglas de negocio unificadas.</li>
-            <li>Automatización de validaciones de calidad de datos y trazabilidad de desvíos operativos.</li>
-            <li>Tableros gerenciales y operativos con semáforos de cobertura, rotación y SLA.</li>
+            <li data-i18n="case.b2.i1">Arquitectura de modelo dimensional y medidas DAX en Power BI con reglas de negocio unificadas.</li>
+            <li data-i18n="case.b2.i2">Automatización de validaciones de calidad de datos y trazabilidad de desvíos operativos.</li>
+            <li data-i18n="case.b2.i3">Tableros gerenciales y operativos con semáforos de cobertura, rotación y SLA.</li>
           </ul>
         </div>
 
         <div class="case-box">
-          <h3><span>03</span> Impacto sostenido</h3>
+          <h3><span>03</span> <span data-i18n="case.b3.title">Impacto sostenido</span></h3>
           <ul>
-            <li>Comités operativos enfocados en acciones correctivas y no en depuración de planillas.</li>
-            <li>Gobernanza de indicadores adoptada por equipos locales con autonomía de lectura.</li>
-            <li>Base analítica escalable lista para incorporar nuevas metas y unidades de control.</li>
+            <li data-i18n="case.b3.i1">Comités operativos enfocados en acciones correctivas y no en depuración de planillas.</li>
+            <li data-i18n="case.b3.i2">Gobernanza de indicadores adoptada por equipos locales con autonomía de lectura.</li>
+            <li data-i18n="case.b3.i3">Base analítica escalable lista para incorporar nuevas metas y unidades de control.</li>
           </ul>
         </div>
       </div>
@@ -1262,45 +1206,45 @@
   <section id="servicios" class="services-section">
     <div class="container">
       <div class="services-header">
-        <h2 class="section-title">Nuestros servicios</h2>
+        <h2 class="section-title" data-i18n="services.title">Nuestros servicios</h2>
         <div class="slider-controls">
-          <button type="button" class="slider-btn" id="prevBtn" aria-label="Anterior">‹</button>
+          <button type="button" class="slider-btn" id="prevBtn" aria-label="Anterior" data-i18n-attr="aria-label:slider.prev">‹</button>
           <span id="slideCounter" style="font-weight: 600; font-size: 0.9rem;">1 / 4</span>
-          <button type="button" class="slider-btn" id="nextBtn" aria-label="Siguiente">›</button>
+          <button type="button" class="slider-btn" id="nextBtn" aria-label="Siguiente" data-i18n-attr="aria-label:slider.next">›</button>
         </div>
       </div>
 
       <div class="services-grid" id="servicesGrid">
         <div class="service-box active">
           <div>
-            <h3>Asesoría BI</h3>
-            <p>En nuestra consultoría de Power BI convertimos información compleja y desordenada en claridad absoluta para tu gerencia y equipos operativos. No solo creamos gráficos atractivos; construimos modelos de datos sólidos que impulsan la rentabilidad y detectan oportunidades ocultas en tu negocio.</p>
+            <h3 data-i18n="services.s1.title">Asesoría BI</h3>
+            <p data-i18n="services.s1.body">En nuestra consultoría de Power BI convertimos información compleja y desordenada en claridad absoluta para tu gerencia y equipos operativos. No solo creamos gráficos atractivos; construimos modelos de datos sólidos que impulsan la rentabilidad y detectan oportunidades ocultas en tu negocio.</p>
           </div>
-          <button type="button" class="link-arrow" data-open-modal="cotizacion" data-service="Asesoría BI (Power BI)">Solicitar asesoría →</button>
+          <button type="button" class="link-arrow" data-open-modal="cotizacion" data-service="Asesoría BI (Power BI)" data-i18n="services.cta">Solicitar asesoría →</button>
         </div>
 
         <div class="service-box">
           <div>
-            <h3>Atracción de talentos</h3>
-            <p>El talento correcto cambia el rumbo de tu empresa. Conectamos tu organización con los perfiles clave que impulsan resultados reales, combinando análisis de mercado, evaluación estratégica y selección de alta precisión.</p>
+            <h3 data-i18n="services.s2.title">Atracción de talentos</h3>
+            <p data-i18n="services.s2.body">El talento correcto cambia el rumbo de tu empresa. Conectamos tu organización con los perfiles clave que impulsan resultados reales, combinando análisis de mercado, evaluación estratégica y selección de alta precisión.</p>
           </div>
-          <button type="button" class="link-arrow" data-open-modal="cotizacion" data-service="Atracción de talentos">Solicitar asesoría →</button>
+          <button type="button" class="link-arrow" data-open-modal="cotizacion" data-service="Atracción de talentos" data-i18n="services.cta">Solicitar asesoría →</button>
         </div>
 
         <div class="service-box">
           <div>
-            <h3>Asesorías logísticas</h3>
-            <p>Deja de apagar incendios operativos; toma el control de tu cadena logística. Diagnosticamos cuellos de botella, rediseñamos rutas y procesos de inventario, y convertimos tu operación en una ventaja competitiva medible.</p>
+            <h3 data-i18n="services.s3.title">Asesorías logísticas</h3>
+            <p data-i18n="services.s3.body">Deja de apagar incendios operativos; toma el control de tu cadena logística. Diagnosticamos cuellos de botella, rediseñamos rutas y procesos de inventario, y convertimos tu operación en una ventaja competitiva medible.</p>
           </div>
-          <button type="button" class="link-arrow" data-open-modal="cotizacion" data-service="Asesorías logísticas">Solicitar asesoría →</button>
+          <button type="button" class="link-arrow" data-open-modal="cotizacion" data-service="Asesorías logísticas" data-i18n="services.cta">Solicitar asesoría →</button>
         </div>
 
         <div class="service-box">
           <div>
-            <h3>Asesoría SAP</h3>
-            <p>Haz que SAP trabaje a favor de tu negocio, no al revés. Optimizamos procesos, integramos módulos y eliminamos fricciones operativas para que tu sistema ERP impulse el crecimiento real de tu empresa.</p>
+            <h3 data-i18n="services.s4.title">Asesoría SAP</h3>
+            <p data-i18n="services.s4.body">Haz que SAP trabaje a favor de tu negocio, no al revés. Optimizamos procesos, integramos módulos y eliminamos fricciones operativas para que tu sistema ERP impulse el crecimiento real de tu empresa.</p>
           </div>
-          <button type="button" class="link-arrow" data-open-modal="cotizacion" data-service="Asesoría SAP">Solicitar asesoría →</button>
+          <button type="button" class="link-arrow" data-open-modal="cotizacion" data-service="Asesoría SAP" data-i18n="services.cta">Solicitar asesoría →</button>
         </div>
       </div>
     </div>
@@ -1310,13 +1254,13 @@
   <section id="carreras" class="careers">
     <div class="container">
       <div class="careers-box">
-        <span class="careers-label">Carrera en DS Consultores</span>
-        <h2>Trabaja con nosotros</h2>
-        <p>Decidir qué carrera es mejor para ti es más que simplemente “conseguir el trabajo”. Es encontrar un lugar donde sabes que marcas la diferencia cada día, donde puedes ser tu yo más auténtico. Es elegir qué impacto crear.</p>
+        <span class="careers-label" data-i18n="careers.label">Carrera en DS Consultores</span>
+        <h2 data-i18n="careers.title">Trabaja con nosotros</h2>
+        <p data-i18n="careers.body">Decidir qué carrera es mejor para ti es más que simplemente “conseguir el trabajo”. Es encontrar un lugar donde sabes que marcas la diferencia cada día, donde puedes ser tu yo más auténtico. Es elegir qué impacto crear.</p>
         <div class="careers-links">
-          <button type="button" class="btn-outline" data-open-modal="vacantes">Tu carrera en DS Consultores</button>
-          <button type="button" class="btn-outline" data-open-modal="vacantes">Ver vacantes</button>
-          <button type="button" class="btn-outline" data-open-modal="contacto">Hablar con nuestro equipo</button>
+          <button type="button" class="btn-outline" data-open-modal="vacantes" data-i18n="careers.c1">Tu carrera en DS Consultores</button>
+          <button type="button" class="btn-outline" data-open-modal="vacantes" data-i18n="careers.c2">Ver vacantes</button>
+          <button type="button" class="btn-outline" data-open-modal="contacto" data-i18n="careers.c3">Hablar con nuestro equipo</button>
         </div>
       </div>
     </div>
@@ -1327,150 +1271,147 @@
     <div class="container">
       <div class="footer-grid">
         <div class="footer-col">
-          <h4>Contáctanos</h4>
+          <h4 data-i18n="footer.col1.title">Contáctanos</h4>
           <ul>
-            <li><button type="button" class="footer-link-btn" data-open-modal="contacto">Póngase en contacto</button></li>
-            <li><button type="button" class="footer-link-btn" data-open-modal="vacantes">Explorar carreras</button></li>
-            <li><a href="#contacto">Ver ubicaciones</a></li>
-            <li><button type="button" class="footer-link-btn" data-open-modal="cotizacion">Solicitud de Cotización</button></li>
+            <li><button type="button" class="footer-link-btn" data-open-modal="contacto" data-i18n="footer.col1.l1">Póngase en contacto</button></li>
+            <li><button type="button" class="footer-link-btn" data-open-modal="vacantes" data-i18n="footer.col1.l2">Explorar carreras</button></li>
+            <li><a href="#contacto" data-i18n="footer.col1.l3">Ver ubicaciones</a></li>
+            <li><button type="button" class="footer-link-btn" data-open-modal="cotizacion" data-i18n="footer.col1.l4">Solicitud de Cotización</button></li>
           </ul>
         </div>
 
         <div class="footer-col">
-          <h4>Más sobre DS Consultores</h4>
+          <h4 data-i18n="footer.col2.title">Más sobre DS Consultores</h4>
           <ul>
-            <li><a href="#insights">Quiénes somos</a></li>
-            <li><a href="#servicios">Qué hacemos</a></li>
-            <li><a href="#caso-claro-chile">Caso Claro Chile</a></li>
-            <li><a href="#insights">Nuestra perspectiva</a></li>
-            <li><a href="#carreras">Alumni</a></li>
-            <li><a href="#insights">Eventos</a></li>
-            <li><a href="#insights">Sala de Prensa</a></li>
+            <li><a href="#insights" data-i18n="footer.col2.l1">Quiénes somos</a></li>
+            <li><a href="#servicios" data-i18n="footer.col2.l2">Qué hacemos</a></li>
+            <li><a href="#caso-claro-chile" data-i18n="footer.col2.l3">Caso Claro Chile</a></li>
+            <li><a href="#insights" data-i18n="footer.col2.l4">Nuestra perspectiva</a></li>
+            <li><a href="#carreras" data-i18n="footer.col2.l5">Alumni</a></li>
+            <li><a href="#insights" data-i18n="footer.col2.l6">Eventos</a></li>
+            <li><a href="#insights" data-i18n="footer.col2.l7">Sala de Prensa</a></li>
           </ul>
         </div>
 
         <div class="footer-col">
-          <h4>Ética y Cumplimiento</h4>
+          <h4 data-i18n="footer.col3.title">Ética y Cumplimiento</h4>
           <ul>
-            <li><a href="#contacto">Reglamento Interno: Prácticas Profesionales</a></li>
-            <li><a href="#contacto">Código de Ética y Conducta</a></li>
-            <li><a href="#contacto">Código de Conducta para Proveedores</a></li>
-            <li><a href="#contacto">Principios Globales de Ética Profesional</a></li>
-            <li><a href="#contacto">Canal de Denuncias</a></li>
-            <li><a href="#contacto">Declaración de Privacidad NAVEX</a></li>
+            <li><a href="#contacto" data-i18n="footer.col3.l1">Reglamento Interno: Prácticas Profesionales</a></li>
+            <li><a href="#contacto" data-i18n="footer.col3.l2">Código de Ética y Conducta</a></li>
+            <li><a href="#contacto" data-i18n="footer.col3.l3">Código de Conducta para Proveedores</a></li>
+            <li><a href="#contacto" data-i18n="footer.col3.l4">Principios Globales de Ética Profesional</a></li>
+            <li><a href="#contacto" data-i18n="footer.col3.l5">Canal de Denuncias</a></li>
+            <li><a href="#contacto" data-i18n="footer.col3.l6">Declaración de Privacidad NAVEX</a></li>
           </ul>
         </div>
       </div>
 
       <div class="legal-links">
-        <a href="#contacto">Términos de Uso</a>
-        <a href="#contacto">Aviso de Cookies</a>
-        <a href="#contacto">Privacidad</a>
+        <a href="#contacto" data-i18n="legal.terms">Términos de Uso</a>
+        <a href="#contacto" data-i18n="legal.cookies">Aviso de Cookies</a>
+        <a href="#contacto" data-i18n="legal.privacy">Privacidad</a>
       </div>
 
-      <p class="legal-text">
+      <p class="legal-text" data-i18n-html="legal.text">
         DS Consultores se refiere a una o más de DS Consultores Global Limited ("DSGL"), su red global de firmas miembro, y sus entidades relacionadas (colectivamente, la "organización DS Consultores"). Cada firma miembro y entidad relacionada es una entidad legalmente separada e independiente, que no puede obligarse ni vincularse entre sí con respecto a terceros.
         <br>© 2026 DS Consultores. Para obtener más información, póngase en contacto con DS Consultores Global.
       </p>
     </div>
   </footer>
 
-  <!-- MODAL FUNCIONAL DE CONTACTO, COTIZACIÓN Y VACANTES -->
+  <!-- MODAL -->
   <div class="modal-backdrop" id="contactModal" role="dialog" aria-modal="true" aria-labelledby="modalHeading">
     <div class="modal-dialog">
       <div class="modal-header">
         <div>
-          <span class="modal-kicker" id="modalKicker">DS Consultores Chile</span>
+          <span class="modal-kicker" id="modalKicker" data-i18n="modal.kicker">DS Consultores Chile</span>
           <h2 class="modal-title" id="modalHeading">Solicitud de Cotización</h2>
         </div>
-        <button type="button" class="modal-close" id="closeModalBtn" aria-label="Cerrar ventana">✕</button>
+        <button type="button" class="modal-close" id="closeModalBtn" aria-label="Cerrar ventana" data-i18n-attr="aria-label:modal.close">✕</button>
       </div>
 
-      <!-- PESTAÑAS -->
       <div class="modal-tabs" role="tablist">
-        <button type="button" class="modal-tab active" data-tab="cotizacion" role="tab" aria-selected="true">Solicitud de Cotización</button>
-        <button type="button" class="modal-tab" data-tab="contacto" role="tab" aria-selected="false">Contacto General</button>
-        <button type="button" class="modal-tab" data-tab="vacantes" role="tab" aria-selected="false">Vacantes</button>
+        <button type="button" class="modal-tab active" data-tab="cotizacion" role="tab" aria-selected="true" data-i18n="modal.tab.quote">Solicitud de Cotización</button>
+        <button type="button" class="modal-tab" data-tab="contacto" role="tab" aria-selected="false" data-i18n="modal.tab.contact">Contacto General</button>
+        <button type="button" class="modal-tab" data-tab="vacantes" role="tab" aria-selected="false" data-i18n="modal.tab.vacancies">Vacantes</button>
       </div>
 
-      <!-- PESTAÑA DE VACANTES DISPONIBLES (4 VACANTES) -->
       <div class="vacancies-panel" id="vacanciesPanel">
-        <p class="vacancies-intro">
+        <p class="vacancies-intro" data-i18n-html="vacancies.intro">
           Explora nuestras oportunidades abiertas en <strong>DS Consultores Chile</strong>. Selecciona el cargo de tu interés para enviar tu postulación directamente a nuestro equipo.
         </p>
 
         <div class="vacancy-list">
           <article class="vacancy-card">
             <div class="vacancy-top">
-              <h3>Consultor/a Senior Power BI &amp; Data Analytics</h3>
+              <h3 data-i18n="vacancies.v1.title">Consultor/a Senior Power BI &amp; Data Analytics</h3>
               <div class="vacancy-badges">
-                <span class="vacancy-badge">Híbrido · Chile</span>
-                <span class="vacancy-badge green">Business Intelligence</span>
+                <span class="vacancy-badge" data-i18n="vacancies.b.hybrid">Híbrido · Chile</span>
+                <span class="vacancy-badge green" data-i18n="vacancies.b.bi">Business Intelligence</span>
               </div>
             </div>
-            <p>Modelado dimensional, DAX avanzado, Power Query, integración con SQL/ERP y diseño de tableros ejecutivos orientados a rentabilidad y control de gestión.</p>
+            <p data-i18n="vacancies.v1.body">Modelado dimensional, DAX avanzado, Power Query, integración con SQL/ERP y diseño de tableros ejecutivos orientados a rentabilidad y control de gestión.</p>
             <div class="vacancy-actions">
-              <button type="button" class="btn-apply" data-apply-vacancy="Consultor/a Senior Power BI & Data Analytics">Postular a este cargo →</button>
+              <button type="button" class="btn-apply" data-apply-vacancy="Consultor/a Senior Power BI & Data Analytics" data-i18n="vacancies.apply">Postular a este cargo →</button>
             </div>
           </article>
 
           <article class="vacancy-card">
             <div class="vacancy-top">
-              <h3>Ingeniero/a de Optimización Logística &amp; Supply Chain</h3>
+              <h3 data-i18n="vacancies.v2.title">Ingeniero/a de Optimización Logística &amp; Supply Chain</h3>
               <div class="vacancy-badges">
-                <span class="vacancy-badge">Híbrido / Terreno</span>
-                <span class="vacancy-badge green">Operaciones y Logística</span>
+                <span class="vacancy-badge" data-i18n="vacancies.b.field">Híbrido / Terreno</span>
+                <span class="vacancy-badge green" data-i18n="vacancies.b.ops">Operaciones y Logística</span>
               </div>
             </div>
-            <p>Levantamiento de procesos, detección de cuellos de botella, gestión de inventarios, ruteo y mejora continua en operaciones de distribución, retail y logística.</p>
+            <p data-i18n="vacancies.v2.body">Levantamiento de procesos, detección de cuellos de botella, gestión de inventarios, ruteo y mejora continua en operaciones de distribución, retail y logística.</p>
             <div class="vacancy-actions">
-              <button type="button" class="btn-apply" data-apply-vacancy="Ingeniero/a de Optimización Logística & Supply Chain">Postular a este cargo →</button>
+              <button type="button" class="btn-apply" data-apply-vacancy="Ingeniero/a de Optimización Logística & Supply Chain" data-i18n="vacancies.apply">Postular a este cargo →</button>
             </div>
           </article>
 
           <article class="vacancy-card">
             <div class="vacancy-top">
-              <h3>Consultor/a Funcional SAP (MM / SD / FI)</h3>
+              <h3 data-i18n="vacancies.v3.title">Consultor/a Funcional SAP (MM / SD / FI)</h3>
               <div class="vacancy-badges">
-                <span class="vacancy-badge">Remoto / Híbrido</span>
-                <span class="vacancy-badge green">Soluciones SAP</span>
+                <span class="vacancy-badge" data-i18n="vacancies.b.remote">Remoto / Híbrido</span>
+                <span class="vacancy-badge green" data-i18n="vacancies.b.sap">Soluciones SAP</span>
               </div>
             </div>
-            <p>Optimización de flujos operativos en SAP, levantamiento de requerimientos, integración de módulos y soporte evolutivo para clientes de mediana y gran empresa.</p>
+            <p data-i18n="vacancies.v3.body">Optimización de flujos operativos en SAP, levantamiento de requerimientos, integración de módulos y soporte evolutivo para clientes de mediana y gran empresa.</p>
             <div class="vacancy-actions">
-              <button type="button" class="btn-apply" data-apply-vacancy="Consultor/a Funcional SAP (MM / SD / FI)">Postular a este cargo →</button>
+              <button type="button" class="btn-apply" data-apply-vacancy="Consultor/a Funcional SAP (MM / SD / FI)" data-i18n="vacancies.apply">Postular a este cargo →</button>
             </div>
           </article>
 
           <article class="vacancy-card">
             <div class="vacancy-top">
-              <h3>Especialista en Atracción de Talento &amp; Headhunting</h3>
+              <h3 data-i18n="vacancies.v4.title">Especialista en Atracción de Talento &amp; Headhunting</h3>
               <div class="vacancy-badges">
-                <span class="vacancy-badge">Híbrido · Chile</span>
-                <span class="vacancy-badge green">Capital Humano</span>
+                <span class="vacancy-badge" data-i18n="vacancies.b.hybrid">Híbrido · Chile</span>
+                <span class="vacancy-badge green" data-i18n="vacancies.b.hr">Capital Humano</span>
               </div>
             </div>
-            <p>Búsqueda estratégica de perfiles técnicos, analíticos y de liderazgo, mapeo de mercado laboral, entrevistas por competencias y acompañamiento a clientes.</p>
+            <p data-i18n="vacancies.v4.body">Búsqueda estratégica de perfiles técnicos, analíticos y de liderazgo, mapeo de mercado laboral, entrevistas por competencias y acompañamiento a clientes.</p>
             <div class="vacancy-actions">
-              <button type="button" class="btn-apply" data-apply-vacancy="Especialista en Atracción de Talento & Headhunting">Postular a este cargo →</button>
+              <button type="button" class="btn-apply" data-apply-vacancy="Especialista en Atracción de Talento & Headhunting" data-i18n="vacancies.apply">Postular a este cargo →</button>
             </div>
           </article>
         </div>
       </div>
 
-      <!-- FORMULARIO (COTIZACIÓN / CONTACTO / POSTULACIÓN) -->
       <form id="dsLeadForm" novalidate>
         <div class="form-grid">
           <div class="form-group">
-            <label for="fullName">Nombre y Apellido *</label>
-            <input type="text" id="fullName" name="fullName" placeholder="Ej. Camila Rojas" required>
-            <span class="error-msg">Ingresa tu nombre completo.</span>
+            <label for="fullName" data-i18n="form.nameLabel">Nombre y Apellido *</label>
+            <input type="text" id="fullName" name="fullName" placeholder="Ej. Camila Rojas" data-i18n-attr="placeholder:form.namePh" required>
+            <span class="error-msg" data-i18n="form.nameErr">Ingresa tu nombre completo.</span>
           </div>
 
           <div class="form-group">
-            <label for="corpEmail">Correo electrónico *</label>
-            <input type="email" id="corpEmail" name="corpEmail" placeholder="nombre@empresa.cl" required>
-            <span class="error-msg">Ingresa un correo electrónico válido.</span>
+            <label for="corpEmail" data-i18n="form.emailLabel">Correo electrónico *</label>
+            <input type="email" id="corpEmail" name="corpEmail" placeholder="nombre@empresa.cl" data-i18n-attr="placeholder:form.emailPh" required>
+            <span class="error-msg" data-i18n="form.emailErr">Ingresa un correo electrónico válido.</span>
           </div>
 
           <div class="form-group" id="companyFieldGroup">
@@ -1480,41 +1421,41 @@
           </div>
 
           <div class="form-group">
-            <label for="phone">Teléfono de contacto</label>
+            <label for="phone" data-i18n="form.phoneLabel">Teléfono de contacto</label>
             <input type="tel" id="phone" name="phone" placeholder="+56 9 1234 5678">
           </div>
 
           <div class="form-group" id="vacancyFieldGroup" style="display: none;">
-            <label for="vacancySelect">Vacante de interés *</label>
+            <label for="vacancySelect" data-i18n="form.vacancyLabel">Vacante de interés *</label>
             <select id="vacancySelect" name="vacancySelect">
-              <option value="">Selecciona una vacante...</option>
-              <option value="Consultor/a Senior Power BI & Data Analytics">Consultor/a Senior Power BI &amp; Data Analytics</option>
-              <option value="Ingeniero/a de Optimización Logística & Supply Chain">Ingeniero/a de Optimización Logística &amp; Supply Chain</option>
-              <option value="Consultor/a Funcional SAP (MM / SD / FI)">Consultor/a Funcional SAP (MM / SD / FI)</option>
-              <option value="Especialista en Atracción de Talento & Headhunting">Especialista en Atracción de Talento &amp; Headhunting</option>
+              <option value="" data-i18n="form.vacancyPh">Selecciona una vacante...</option>
+              <option value="Consultor/a Senior Power BI & Data Analytics" data-i18n="vacancies.v1.title">Consultor/a Senior Power BI &amp; Data Analytics</option>
+              <option value="Ingeniero/a de Optimización Logística & Supply Chain" data-i18n="vacancies.v2.title">Ingeniero/a de Optimización Logística &amp; Supply Chain</option>
+              <option value="Consultor/a Funcional SAP (MM / SD / FI)" data-i18n="vacancies.v3.title">Consultor/a Funcional SAP (MM / SD / FI)</option>
+              <option value="Especialista en Atracción de Talento & Headhunting" data-i18n="vacancies.v4.title">Especialista en Atracción de Talento &amp; Headhunting</option>
             </select>
-            <span class="error-msg">Selecciona la vacante a la que deseas postular.</span>
+            <span class="error-msg" data-i18n="form.vacancyErr">Selecciona la vacante a la que deseas postular.</span>
           </div>
 
           <div class="form-group" id="serviceFieldGroup">
-            <label for="serviceSelect">Práctica o Servicio *</label>
+            <label for="serviceSelect" data-i18n="form.serviceLabel">Práctica o Servicio *</label>
             <select id="serviceSelect" name="serviceSelect">
-              <option value="">Selecciona un área...</option>
-              <option value="Asesoría BI (Power BI)">Asesoría BI</option>
-              <option value="Atracción de talentos">Atracción de talentos</option>
-              <option value="Asesorías logísticas">Asesorías logísticas</option>
-              <option value="Asesoría SAP">Asesoría SAP</option>
+              <option value="" data-i18n="form.servicePh">Selecciona un área...</option>
+              <option value="Asesoría BI (Power BI)" data-i18n="services.s1.title">Asesoría BI</option>
+              <option value="Atracción de talentos" data-i18n="services.s2.title">Atracción de talentos</option>
+              <option value="Asesorías logísticas" data-i18n="services.s3.title">Asesorías logísticas</option>
+              <option value="Asesoría SAP" data-i18n="services.s4.title">Asesoría SAP</option>
             </select>
-            <span class="error-msg">Selecciona un servicio de interés.</span>
+            <span class="error-msg" data-i18n="form.serviceErr">Selecciona un servicio de interés.</span>
           </div>
 
           <div class="form-group" id="budgetFieldGroup">
-            <label for="budgetRange">Alcance o Presupuesto Estimado</label>
+            <label for="budgetRange" data-i18n="form.budgetLabel">Alcance o Presupuesto Estimado</label>
             <select id="budgetRange" name="budgetRange">
-              <option value="Por definir en reunión">Por definir en reunión</option>
-              <option value="Menos de UF 500">Menos de UF 500</option>
-              <option value="UF 500 – UF 1.500">UF 500 – UF 1.500</option>
-              <option value="Más de UF 1.500">Más de UF 1.500</option>
+              <option value="Por definir en reunión" data-i18n="form.budget.tbd">Por definir en reunión</option>
+              <option value="Menos de UF 500" data-i18n="form.budget.low">Menos de UF 500</option>
+              <option value="UF 500 – UF 1.500" data-i18n="form.budget.mid">UF 500 – UF 1.500</option>
+              <option value="Más de UF 1.500" data-i18n="form.budget.high">Más de UF 1.500</option>
             </select>
           </div>
 
@@ -1527,28 +1468,490 @@
 
         <label class="checkbox-row">
           <input type="checkbox" id="privacyConsent" required>
-          <span>Acepto la Política de Privacidad de DS Consultores Chile y autorizo el tratamiento de mis datos para responder esta solicitud. *</span>
+          <span data-i18n="form.consent">Acepto la Política de Privacidad de DS Consultores Chile y autorizo el tratamiento de mis datos para responder esta solicitud. *</span>
         </label>
-        <div class="error-msg" id="consentError" style="margin-top: -0.9rem; margin-bottom: 1rem;">Debes aceptar la política de privacidad para continuar.</div>
+        <div class="error-msg" id="consentError" style="margin-top: -0.9rem; margin-bottom: 1rem;" data-i18n="form.consentErr">Debes aceptar la política de privacidad para continuar.</div>
 
         <div class="modal-footer-actions">
-          <button type="button" class="btn-cancel" id="cancelModalBtn">Cancelar</button>
+          <button type="button" class="btn-cancel" id="cancelModalBtn" data-i18n="form.cancel">Cancelar</button>
           <button type="submit" class="btn-primary" id="submitFormBtn">Enviar Solicitud</button>
         </div>
       </form>
 
-      <!-- PANTALLA DE CONFIRMACIÓN -->
       <div class="success-state" id="formSuccessState">
         <div class="success-badge">✓</div>
-        <h3 style="font-size: 1.5rem; font-weight: 500; margin-bottom: 0.5rem;">¡Solicitud recibida con éxito!</h3>
-        <p style="color: #555; font-size: 0.95rem;">Un especialista de <strong>DS Consultores Chile</strong> revisará tu información y se pondrá en contacto contigo a la brevedad.</p>
+        <h3 style="font-size: 1.5rem; font-weight: 500; margin-bottom: 0.5rem;" data-i18n="success.title">¡Solicitud recibida con éxito!</h3>
+        <p style="color: #555; font-size: 0.95rem;" data-i18n-html="success.subtitle">Un especialista de <strong>DS Consultores Chile</strong> revisará tu información y se pondrá en contacto contigo a la brevedad.</p>
         <div class="success-summary" id="successSummaryBox"></div>
-        <button type="button" class="btn-primary" id="doneSuccessBtn">Volver al sitio</button>
+        <button type="button" class="btn-primary" id="doneSuccessBtn" data-i18n="success.done">Volver al sitio</button>
       </div>
     </div>
   </div>
 
   <script>
+    // DICCIONARIO DE TRADUCCIÓN ES / EN
+    const I18N = {
+      es: {
+        docTitle: 'DS Consultores | Auditoría, Consultoría, Power Bi',
+        langBtn: 'Chile (ES)',
+        'nav.services': 'Qué hacemos',
+        'nav.case': 'Caso Claro Chile',
+        'nav.insights': 'Lo último en DS Consultores',
+        'nav.careers': 'Trabaja con nosotros',
+        'nav.contact': 'Contáctanos',
+        'nav.quote': 'Cotizar',
+        'hero.title': '"El futuro de tu negocio se construye con decisiones inteligentes."',
+        'hero.subtitle': 'Together makes progress',
+        'hero.ctaCase': 'Ver caso Claro Chile',
+        'hero.ctaQuote': 'Solicitar Cotización',
+        'hero.imgAlt': 'David Sepúlveda - CEO de DS Consultores',
+        'subnav.about': 'Quiénes somos',
+        'subnav.services': 'Qué hacemos',
+        'subnav.case': 'Caso Claro Chile',
+        'subnav.careers': 'Trabaja con nosotros',
+        'insights.title': 'Lo último en DS Consultores',
+        'insights.c1.tag': '¿Quién es nuestro CEO?',
+        'insights.c1.title': 'David Sepúlveda — CEO & Fundador',
+        'insights.c1.body': 'Ejecutivo especialista en Gestión de Operaciones, Control de Gestión y Business Intelligence, con amplia experiencia liderando procesos críticos y transformación analítica en empresas de logística, banca, retail y consultoría. Como CEO de DS Consultores, impulsa una filosofía de trabajo basada en datos, excelencia operacional y mejora continua, ayudando a las empresas a convertir información compleja en decisiones estratégicas de alto impacto.',
+        'insights.c2.tag': 'Historia DS Consultores',
+        'insights.c2.title': 'Nuestra Historia: Innovación y estrategia desde 2024',
+        'insights.c2.body': 'Fundada en 2024, DS Consultores nació con el propósito de transformar la manera en que las empresas gestionan sus operaciones y aprovechan sus datos. Lo que comenzó como una iniciativa enfocada en aportar claridad analítica y rigor operacional, evolucionó rápidamente hacia una firma integral de consultoría en Business Intelligence, optimización logística, soluciones SAP y atracción de talento, acompañando a organizaciones en su camino hacia la eficiencia y el crecimiento sostenible.',
+        'insights.c3.tag': 'Nuestro enfoque',
+        'insights.c3.title': 'Datos, procesos y ejecución con impacto medible',
+        'insights.c3.body': 'Combinamos análisis operacional, inteligencia de negocios y control de gestión para que cada decisión se respalde en información confiable. Trabajamos codo a codo con los equipos para ordenar procesos, detectar desvíos y sostener mejoras en el tiempo.',
+        'insights.c3.link': 'Ver caso Claro Chile →',
+        'case.badge': 'Caso de Éxito · Telecomunicaciones & Supply Chain · Chile',
+        'case.title': 'Claro Chile: Visibilidad operacional, control de stock y BI ejecutivo',
+        'case.subtitle': 'Estandarización de modelos analíticos en Power BI, conciliación de datos operativos y rediseño de control de inventarios para acelerar la toma de decisiones en operaciones comerciales y logísticas.',
+        'case.cta': 'Solicitar diagnóstico similar →',
+        'case.m1.label': 'Tiempo de cierre y reporting',
+        'case.m1.detail': 'Consolidación automatizada de indicadores semanales y de cierre mensual.',
+        'case.m2.label': 'Precisión en pronóstico de demanda',
+        'case.m2.detail': 'Mayor alineación entre abastecimiento, rotación de equipos y puntos de venta.',
+        'case.m3.label': 'Quiebres de stock críticos',
+        'case.m3.detail': 'Alertas tempranas de cobertura y reposición en zonas de alta rotación.',
+        'case.m4.label': 'Latencia de actualización de datos',
+        'case.m4.detail': 'Transición desde planillas manuales diferidas a tableros trazables.',
+        'case.b1.title': 'Desafío inicial',
+        'case.b1.body': 'La dispersión de fuentes operativas y las planillas manuales dificultaban conciliar en tiempo oportuno el estado de inventarios, desvíos de cumplimiento y márgenes por canal, generando fricción entre áreas técnicas, comerciales y de control de gestión.',
+        'case.b2.title': 'Solución implementada',
+        'case.b2.i1': 'Arquitectura de modelo dimensional y medidas DAX en Power BI con reglas de negocio unificadas.',
+        'case.b2.i2': 'Automatización de validaciones de calidad de datos y trazabilidad de desvíos operativos.',
+        'case.b2.i3': 'Tableros gerenciales y operativos con semáforos de cobertura, rotación y SLA.',
+        'case.b3.title': 'Impacto sostenido',
+        'case.b3.i1': 'Comités operativos enfocados en acciones correctivas y no en depuración de planillas.',
+        'case.b3.i2': 'Gobernanza de indicadores adoptada por equipos locales con autonomía de lectura.',
+        'case.b3.i3': 'Base analítica escalable lista para incorporar nuevas metas y unidades de control.',
+        'services.title': 'Nuestros servicios',
+        'slider.prev': 'Anterior',
+        'slider.next': 'Siguiente',
+        'services.s1.title': 'Asesoría BI',
+        'services.s1.body': 'En nuestra consultoría de Power BI convertimos información compleja y desordenada en claridad absoluta para tu gerencia y equipos operativos. No solo creamos gráficos atractivos; construimos modelos de datos sólidos que impulsan la rentabilidad y detectan oportunidades ocultas en tu negocio.',
+        'services.s2.title': 'Atracción de talentos',
+        'services.s2.body': 'El talento correcto cambia el rumbo de tu empresa. Conectamos tu organización con los perfiles clave que impulsan resultados reales, combinando análisis de mercado, evaluación estratégica y selección de alta precisión.',
+        'services.s3.title': 'Asesorías logísticas',
+        'services.s3.body': 'Deja de apagar incendios operativos; toma el control de tu cadena logística. Diagnosticamos cuellos de botella, rediseñamos rutas y procesos de inventario, y convertimos tu operación en una ventaja competitiva medible.',
+        'services.s4.title': 'Asesoría SAP',
+        'services.s4.body': 'Haz que SAP trabaje a favor de tu negocio, no al revés. Optimizamos procesos, integramos módulos y eliminamos fricciones operativas para que tu sistema ERP impulse el crecimiento real de tu empresa.',
+        'services.cta': 'Solicitar asesoría →',
+        'careers.label': 'Carrera en DS Consultores',
+        'careers.title': 'Trabaja con nosotros',
+        'careers.body': 'Decidir qué carrera es mejor para ti es más que simplemente “conseguir el trabajo”. Es encontrar un lugar donde sabes que marcas la diferencia cada día, donde puedes ser tu yo más auténtico. Es elegir qué impacto crear.',
+        'careers.c1': 'Tu carrera en DS Consultores',
+        'careers.c2': 'Ver vacantes',
+        'careers.c3': 'Hablar con nuestro equipo',
+        'footer.col1.title': 'Contáctanos',
+        'footer.col1.l1': 'Póngase en contacto',
+        'footer.col1.l2': 'Explorar carreras',
+        'footer.col1.l3': 'Ver ubicaciones',
+        'footer.col1.l4': 'Solicitud de Cotización',
+        'footer.col2.title': 'Más sobre DS Consultores',
+        'footer.col2.l1': 'Quiénes somos',
+        'footer.col2.l2': 'Qué hacemos',
+        'footer.col2.l3': 'Caso Claro Chile',
+        'footer.col2.l4': 'Nuestra perspectiva',
+        'footer.col2.l5': 'Alumni',
+        'footer.col2.l6': 'Eventos',
+        'footer.col2.l7': 'Sala de Prensa',
+        'footer.col3.title': 'Ética y Cumplimiento',
+        'footer.col3.l1': 'Reglamento Interno: Prácticas Profesionales',
+        'footer.col3.l2': 'Código de Ética y Conducta',
+        'footer.col3.l3': 'Código de Conducta para Proveedores',
+        'footer.col3.l4': 'Principios Globales de Ética Profesional',
+        'footer.col3.l5': 'Canal de Denuncias',
+        'footer.col3.l6': 'Declaración de Privacidad NAVEX',
+        'legal.terms': 'Términos de Uso',
+        'legal.cookies': 'Aviso de Cookies',
+        'legal.privacy': 'Privacidad',
+        'legal.text': 'DS Consultores se refiere a una o más de DS Consultores Global Limited ("DSGL"), su red global de firmas miembro, y sus entidades relacionadas (colectivamente, la "organización DS Consultores"). Cada firma miembro y entidad relacionada es una entidad legalmente separada e independiente, que no puede obligarse ni vincularse entre sí con respecto a terceros.<br>© 2026 DS Consultores. Para obtener más información, póngase en contacto con DS Consultores Global.',
+        'modal.kicker': 'DS Consultores Chile',
+        'modal.close': 'Cerrar ventana',
+        'modal.tab.quote': 'Solicitud de Cotización',
+        'modal.tab.contact': 'Contacto General',
+        'modal.tab.vacancies': 'Vacantes',
+        'vacancies.title': 'Vacantes Disponibles',
+        'vacancies.intro': 'Explora nuestras oportunidades abiertas en <strong>DS Consultores Chile</strong>. Selecciona el cargo de tu interés para enviar tu postulación directamente a nuestro equipo.',
+        'vacancies.b.hybrid': 'Híbrido · Chile',
+        'vacancies.b.field': 'Híbrido / Terreno',
+        'vacancies.b.remote': 'Remoto / Híbrido',
+        'vacancies.b.bi': 'Business Intelligence',
+        'vacancies.b.ops': 'Operaciones y Logística',
+        'vacancies.b.sap': 'Soluciones SAP',
+        'vacancies.b.hr': 'Capital Humano',
+        'vacancies.v1.title': 'Consultor/a Senior Power BI & Data Analytics',
+        'vacancies.v1.body': 'Modelado dimensional, DAX avanzado, Power Query, integración con SQL/ERP y diseño de tableros ejecutivos orientados a rentabilidad y control de gestión.',
+        'vacancies.v2.title': 'Ingeniero/a de Optimización Logística & Supply Chain',
+        'vacancies.v2.body': 'Levantamiento de procesos, detección de cuellos de botella, gestión de inventarios, ruteo y mejora continua en operaciones de distribución, retail y logística.',
+        'vacancies.v3.title': 'Consultor/a Funcional SAP (MM / SD / FI)',
+        'vacancies.v3.body': 'Optimización de flujos operativos en SAP, levantamiento de requerimientos, integración de módulos y soporte evolutivo para clientes de mediana y gran empresa.',
+        'vacancies.v4.title': 'Especialista en Atracción de Talento & Headhunting',
+        'vacancies.v4.body': 'Búsqueda estratégica de perfiles técnicos, analíticos y de liderazgo, mapeo de mercado laboral, entrevistas por competencias y acompañamiento a clientes.',
+        'vacancies.apply': 'Postular a este cargo →',
+        'form.nameLabel': 'Nombre y Apellido *',
+        'form.namePh': 'Ej. Camila Rojas',
+        'form.nameErr': 'Ingresa tu nombre completo.',
+        'form.emailLabel': 'Correo electrónico *',
+        'form.emailPh': 'nombre@empresa.cl',
+        'form.emailErr': 'Ingresa un correo electrónico válido.',
+        'form.companyLabel': 'Empresa / Organización *',
+        'form.companyPh': 'Ej. Inversiones del Sur SpA',
+        'form.companyErr': 'Indica el nombre de tu empresa.',
+        'form.linkedinLabel': 'Enlace LinkedIn o Portafolio *',
+        'form.linkedinPh': 'Ej. https://www.linkedin.com/in/tu-perfil',
+        'form.linkedinErr': 'Indica tu enlace de LinkedIn o portafolio.',
+        'form.phoneLabel': 'Teléfono de contacto',
+        'form.vacancyLabel': 'Vacante de interés *',
+        'form.vacancyPh': 'Selecciona una vacante...',
+        'form.vacancyErr': 'Selecciona la vacante a la que deseas postular.',
+        'form.serviceLabel': 'Práctica o Servicio *',
+        'form.servicePh': 'Selecciona un área...',
+        'form.serviceErr': 'Selecciona un servicio de interés.',
+        'form.budgetLabel': 'Alcance o Presupuesto Estimado',
+        'form.budget.tbd': 'Por definir en reunión',
+        'form.budget.low': 'Menos de UF 500',
+        'form.budget.mid': 'UF 500 – UF 1.500',
+        'form.budget.high': 'Más de UF 1.500',
+        'form.detailsLabel': 'Detalle de tu requerimiento *',
+        'form.detailsPh': 'Cuéntanos brevemente los objetivos, plazos o desafíos de tu organización...',
+        'form.detailsErr': 'Describe brevemente tu consulta o requerimiento.',
+        'form.appDetailsLabel': 'Experiencia relevante y disponibilidad *',
+        'form.appDetailsPh': 'Resume tu experiencia en el cargo, herramientas que dominas y disponibilidad...',
+        'form.appDetailsErr': 'Cuéntanos brevemente tu experiencia y disponibilidad.',
+        'form.consent': 'Acepto la Política de Privacidad de DS Consultores Chile y autorizo el tratamiento de mis datos para responder esta solicitud. *',
+        'form.consentErr': 'Debes aceptar la política de privacidad para continuar.',
+        'form.cancel': 'Cancelar',
+        'form.submitQuote': 'Enviar Solicitud de Cotización',
+        'form.submitContact': 'Enviar Mensaje',
+        'form.submitApp': 'Enviar Postulación',
+        'form.sending': 'Enviando...',
+        'modal.title.quote': 'Solicitud de Cotización',
+        'modal.title.contact': 'Póngase en contacto con DS Consultores',
+        'modal.title.app': 'Postulación a Vacante',
+        'success.title': '¡Solicitud recibida con éxito!',
+        'success.subtitle': 'Un especialista de <strong>DS Consultores Chile</strong> revisará tu información y se pondrá en contacto contigo a la brevedad.',
+        'success.done': 'Volver al sitio',
+        'summary.ref': 'N° de seguimiento',
+        'summary.name': 'Nombre',
+        'summary.email': 'Correo',
+        'summary.phone': 'Teléfono',
+        'summary.type': 'Tipo de consulta',
+        'summary.contactGeneral': 'Contacto General',
+        'summary.service': 'Servicio',
+        'summary.budget': 'Presupuesto estimado',
+        'summary.vacancy': 'Vacante',
+        'summary.profile': 'Perfil / LinkedIn',
+        'summary.notSpecified': 'No indicado',
+        'error.sheets': 'No se pudo registrar la cotización en Google Sheets. Verifica la URL y los permisos de despliegue de Apps Script.'
+      },
+      en: {
+        docTitle: 'DS Consultores | Audit, Consulting, Power BI',
+        langBtn: 'English (EN)',
+        'nav.services': 'What we do',
+        'nav.case': 'Claro Chile Case',
+        'nav.insights': 'Latest from DS Consultores',
+        'nav.careers': 'Careers',
+        'nav.contact': 'Contact us',
+        'nav.quote': 'Get a quote',
+        'hero.title': '"The future of your business is built with smart decisions."',
+        'hero.subtitle': 'Together makes progress',
+        'hero.ctaCase': 'View Claro Chile case',
+        'hero.ctaQuote': 'Request a Quote',
+        'hero.imgAlt': 'David Sepúlveda - CEO of DS Consultores',
+        'subnav.about': 'About us',
+        'subnav.services': 'What we do',
+        'subnav.case': 'Claro Chile Case',
+        'subnav.careers': 'Careers',
+        'insights.title': 'Latest from DS Consultores',
+        'insights.c1.tag': 'Who is our CEO?',
+        'insights.c1.title': 'David Sepúlveda — CEO & Founder',
+        'insights.c1.body': 'Executive specialized in Operations Management, Management Control, and Business Intelligence, with extensive experience leading critical processes and analytical transformation in logistics, banking, retail, and consulting. As CEO of DS Consultores, he drives a data-led philosophy focused on operational excellence and continuous improvement, helping organizations turn complex information into high-impact strategic decisions.',
+        'insights.c2.tag': 'DS Consultores History',
+        'insights.c2.title': 'Our Story: Innovation and strategy since 2024',
+        'insights.c2.body': 'Founded in 2024, DS Consultores was created to transform how companies manage operations and leverage their data. What began as an initiative to bring analytical clarity and operational rigor quickly evolved into a comprehensive consulting firm in Business Intelligence, logistics optimization, SAP solutions, and talent acquisition, supporting sustainable growth.',
+        'insights.c3.tag': 'Our approach',
+        'insights.c3.title': 'Data, processes, and execution with measurable impact',
+        'insights.c3.body': 'We combine operational analysis, business intelligence, and management control so every decision is backed by reliable information. We work side by side with teams to streamline processes, spot deviations, and sustain improvements over time.',
+        'insights.c3.link': 'View Claro Chile case →',
+        'case.badge': 'Case Study · Telecommunications & Supply Chain · Chile',
+        'case.title': 'Claro Chile: Operational visibility, stock control, and executive BI',
+        'case.subtitle': 'Standardization of Power BI analytical models, operational data reconciliation, and inventory control redesign to speed up commercial and logistics decision-making.',
+        'case.cta': 'Request a similar assessment →',
+        'case.m1.label': 'Close & reporting cycle time',
+        'case.m1.detail': 'Automated consolidation of weekly and monthly closing KPIs.',
+        'case.m2.label': 'Demand forecast accuracy',
+        'case.m2.detail': 'Stronger alignment across supply, device turnover, and retail stores.',
+        'case.m3.label': 'Critical stockouts',
+        'case.m3.detail': 'Early coverage and replenishment alerts in high-velocity zones.',
+        'case.m4.label': 'Data refresh latency',
+        'case.m4.detail': 'Transition from delayed spreadsheets to traceable dashboards.',
+        'case.b1.title': 'Initial challenge',
+        'case.b1.body': 'Scattered operational sources and manual spreadsheets made it difficult to reconcile inventory status, SLA variances, and channel margins on time, creating friction across technical, commercial, and controlling teams.',
+        'case.b2.title': 'Solution implemented',
+        'case.b2.i1': 'Dimensional model architecture and DAX measures in Power BI with unified business rules.',
+        'case.b2.i2': 'Automated data quality validations and operational variance traceability.',
+        'case.b2.i3': 'Executive and operational dashboards with coverage, turnover, and SLA alerts.',
+        'case.b3.title': 'Sustained impact',
+        'case.b3.i1': 'Operating committees focused on corrective actions rather than spreadsheet cleanup.',
+        'case.b3.i2': 'KPI governance adopted by local teams with self-service readability.',
+        'case.b3.i3': 'Scalable analytics foundation ready for new targets and control units.',
+        'services.title': 'Our services',
+        'slider.prev': 'Previous',
+        'slider.next': 'Next',
+        'services.s1.title': 'BI Advisory',
+        'services.s1.body': 'In our Power BI consulting practice, we turn complex, fragmented data into clear visibility for leadership and operations. Beyond visuals, we build solid data models that drive profitability and uncover hidden opportunities.',
+        'services.s2.title': 'Talent Acquisition',
+        'services.s2.body': 'The right talent changes your company’s trajectory. We connect your organization with key profiles that deliver real results, combining market analysis, strategic assessment, and high-precision selection.',
+        'services.s3.title': 'Logistics Advisory',
+        'services.s3.body': 'Stop putting out operational fires; take control of your supply chain. We diagnose bottlenecks, redesign routes and inventory processes, and turn operations into a measurable competitive edge.',
+        'services.s4.title': 'SAP Advisory',
+        'services.s4.body': 'Make SAP work for your business, not against it. We optimize processes, integrate modules, and eliminate operational friction so your ERP drives real company growth.',
+        'services.cta': 'Request advisory →',
+        'careers.label': 'Careers at DS Consultores',
+        'careers.title': 'Work with us',
+        'careers.body': 'Choosing a career is more than just “getting a job.” It’s finding a place where you make a difference every day, bring your authentic self, and choose the impact you want to create.',
+        'careers.c1': 'Your career at DS Consultores',
+        'careers.c2': 'View open roles',
+        'careers.c3': 'Talk to our team',
+        'footer.col1.title': 'Contact us',
+        'footer.col1.l1': 'Get in touch',
+        'footer.col1.l2': 'Explore careers',
+        'footer.col1.l3': 'View locations',
+        'footer.col1.l4': 'Request a Quote',
+        'footer.col2.title': 'More about DS Consultores',
+        'footer.col2.l1': 'About us',
+        'footer.col2.l2': 'What we do',
+        'footer.col2.l3': 'Claro Chile Case',
+        'footer.col2.l4': 'Our perspective',
+        'footer.col2.l5': 'Alumni',
+        'footer.col2.l6': 'Events',
+        'footer.col2.l7': 'Press Room',
+        'footer.col3.title': 'Ethics & Compliance',
+        'footer.col3.l1': 'Internal Regulations: Internships',
+        'footer.col3.l2': 'Code of Ethics & Conduct',
+        'footer.col3.l3': 'Supplier Code of Conduct',
+        'footer.col3.l4': 'Global Principles of Ethics',
+        'footer.col3.l5': 'Ethics Hotline',
+        'footer.col3.l6': 'NAVEX Privacy Statement',
+        'legal.terms': 'Terms of Use',
+        'legal.cookies': 'Cookie Notice',
+        'legal.privacy': 'Privacy',
+        'legal.text': 'DS Consultores refers to one or more of DS Consultores Global Limited ("DSGL"), its global network of member firms, and its related entities (collectively, the "DS Consultores organization"). Each member firm and related entity is a legally separate and independent entity.<br>© 2026 DS Consultores. For more information, please contact DS Consultores Global.',
+        'modal.kicker': 'DS Consultores Chile',
+        'modal.close': 'Close window',
+        'modal.tab.quote': 'Request a Quote',
+        'modal.tab.contact': 'General Contact',
+        'modal.tab.vacancies': 'Open Roles',
+        'vacancies.title': 'Available Roles',
+        'vacancies.intro': 'Explore our open opportunities at <strong>DS Consultores Chile</strong>. Select a role to submit your application directly to our team.',
+        'vacancies.b.hybrid': 'Hybrid · Chile',
+        'vacancies.b.field': 'Hybrid / On-site',
+        'vacancies.b.remote': 'Remote / Hybrid',
+        'vacancies.b.bi': 'Business Intelligence',
+        'vacancies.b.ops': 'Operations & Logistics',
+        'vacancies.b.sap': 'SAP Solutions',
+        'vacancies.b.hr': 'Human Capital',
+        'vacancies.v1.title': 'Senior Power BI & Data Analytics Consultant',
+        'vacancies.v1.body': 'Dimensional modeling, advanced DAX, Power Query, SQL/ERP integration, and executive dashboards focused on profitability and management control.',
+        'vacancies.v2.title': 'Logistics Optimization & Supply Chain Engineer',
+        'vacancies.v2.body': 'Process mapping, bottleneck analysis, inventory management, routing, and continuous improvement across distribution, retail, and logistics.',
+        'vacancies.v3.title': 'SAP Functional Consultant (MM / SD / FI)',
+        'vacancies.v3.body': 'SAP operational workflow optimization, requirements gathering, module integration, and ongoing support for mid-market and enterprise clients.',
+        'vacancies.v4.title': 'Talent Acquisition & Headhunting Specialist',
+        'vacancies.v4.body': 'Strategic sourcing for technical, analytical, and leadership roles, labor market mapping, competency interviews, and client advisory.',
+        'vacancies.apply': 'Apply for this role →',
+        'form.nameLabel': 'Full Name *',
+        'form.namePh': 'e.g. Camila Rojas',
+        'form.nameErr': 'Please enter your full name.',
+        'form.emailLabel': 'Email address *',
+        'form.emailPh': 'name@company.com',
+        'form.emailErr': 'Please enter a valid email address.',
+        'form.companyLabel': 'Company / Organization *',
+        'form.companyPh': 'e.g. Inversiones del Sur SpA',
+        'form.companyErr': 'Please enter your company name.',
+        'form.linkedinLabel': 'LinkedIn or Portfolio URL *',
+        'form.linkedinPh': 'e.g. https://www.linkedin.com/in/your-profile',
+        'form.linkedinErr': 'Please enter your LinkedIn or portfolio link.',
+        'form.phoneLabel': 'Contact phone',
+        'form.vacancyLabel': 'Role of interest *',
+        'form.vacancyPh': 'Select a role...',
+        'form.vacancyErr': 'Please select the role you want to apply for.',
+        'form.serviceLabel': 'Practice or Service *',
+        'form.servicePh': 'Select a practice...',
+        'form.serviceErr': 'Please select a service.',
+        'form.budgetLabel': 'Scope or Estimated Budget',
+        'form.budget.tbd': 'To be defined in meeting',
+        'form.budget.low': 'Under UF 500',
+        'form.budget.mid': 'UF 500 – UF 1,500',
+        'form.budget.high': 'Over UF 1,500',
+        'form.detailsLabel': 'Requirement details *',
+        'form.detailsPh': 'Tell us briefly about your goals, timelines, or organizational challenges...',
+        'form.detailsErr': 'Please describe your inquiry or requirement.',
+        'form.appDetailsLabel': 'Relevant experience & availability *',
+        'form.appDetailsPh': 'Summarize your experience for this role, tools you master, and availability...',
+        'form.appDetailsErr': 'Please share your relevant experience and availability.',
+        'form.consent': 'I accept the DS Consultores Chile Privacy Policy and authorize processing my data to respond to this request. *',
+        'form.consentErr': 'You must accept the privacy policy to continue.',
+        'form.cancel': 'Cancel',
+        'form.submitQuote': 'Submit Quote Request',
+        'form.submitContact': 'Send Message',
+        'form.submitApp': 'Submit Application',
+        'form.sending': 'Sending...',
+        'modal.title.quote': 'Request a Quote',
+        'modal.title.contact': 'Get in touch with DS Consultores',
+        'modal.title.app': 'Job Application',
+        'success.title': 'Request received successfully!',
+        'success.subtitle': 'A specialist at <strong>DS Consultores Chile</strong> will review your information and contact you shortly.',
+        'success.done': 'Back to site',
+        'summary.ref': 'Tracking ID',
+        'summary.name': 'Name',
+        'summary.email': 'Email',
+        'summary.phone': 'Phone',
+        'summary.type': 'Inquiry type',
+        'summary.contactGeneral': 'General Contact',
+        'summary.service': 'Service',
+        'summary.budget': 'Estimated budget',
+        'summary.vacancy': 'Role',
+        'summary.profile': 'Profile / LinkedIn',
+        'summary.notSpecified': 'Not provided',
+        'error.sheets': 'Could not record the quote in Google Sheets. Check the Apps Script URL and deployment permissions.'
+      }
+    };
+
+    const LANG_STORAGE_KEY = 'ds_consultores_lang';
+    let currentLang = 'es';
+    let currentMode = 'cotizacion';
+    let lastSubmittedPayload = null;
+
+    const langToggleBtn = document.getElementById('langToggleBtn');
+    const modal = document.getElementById('contactModal');
+    const modalHeading = document.getElementById('modalHeading');
+    const modalTabs = document.querySelectorAll('.modal-tab');
+    const vacanciesPanel = document.getElementById('vacanciesPanel');
+    const form = document.getElementById('dsLeadForm');
+    const successState = document.getElementById('formSuccessState');
+    const summaryBox = document.getElementById('successSummaryBox');
+
+    const companyFieldGroup = document.getElementById('companyFieldGroup');
+    const companyLabel = document.getElementById('companyLabel');
+    const companyInput = document.getElementById('companyName');
+    const companyError = document.getElementById('companyError');
+
+    const vacancyFieldGroup = document.getElementById('vacancyFieldGroup');
+    const vacancySelect = document.getElementById('vacancySelect');
+
+    const serviceFieldGroup = document.getElementById('serviceFieldGroup');
+    const budgetFieldGroup = document.getElementById('budgetFieldGroup');
+    const serviceSelect = document.getElementById('serviceSelect');
+
+    const detailsLabel = document.getElementById('detailsLabel');
+    const projectDetails = document.getElementById('projectDetails');
+    const detailsError = document.getElementById('detailsError');
+    const submitFormBtn = document.getElementById('submitFormBtn');
+
+    function t(key) {
+      return (I18N[currentLang] && I18N[currentLang][key]) || (I18N.es && I18N.es[key]) || key;
+    }
+
+    function escapeHtml(value) {
+      return String(value ?? '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    function renderSuccessSummary(payload) {
+      if (!summaryBox || !payload) return;
+      const isCotizacion = payload.mode === 'cotizacion';
+      const isPostulacion = payload.mode === 'postulacion';
+
+      let extraSummary = `<div><strong>${escapeHtml(t('summary.type'))}:</strong> ${escapeHtml(t('summary.contactGeneral'))}</div>`;
+      if (isCotizacion) {
+        extraSummary = `
+          <div><strong>${escapeHtml(t('summary.service'))}:</strong> ${escapeHtml(payload.servicio)}</div>
+          <div><strong>${escapeHtml(t('summary.budget'))}:</strong> ${escapeHtml(payload.presupuesto)}</div>
+        `;
+      } else if (isPostulacion) {
+        extraSummary = `
+          <div><strong>${escapeHtml(t('summary.vacancy'))}:</strong> ${escapeHtml(payload.vacante)}</div>
+          <div><strong>${escapeHtml(t('summary.profile'))}:</strong> ${escapeHtml(payload.empresa)}</div>
+        `;
+      }
+
+      summaryBox.innerHTML = `
+        <div><strong>${escapeHtml(t('summary.ref'))}:</strong> ${escapeHtml(payload.refCode)}</div>
+        <div><strong>${escapeHtml(t('summary.name'))}:</strong> ${escapeHtml(payload.nombre)}</div>
+        <div><strong>${escapeHtml(t('summary.email'))}:</strong> ${escapeHtml(payload.correo)}</div>
+        <div><strong>${escapeHtml(t('summary.phone'))}:</strong> ${escapeHtml(payload.telefono)}</div>
+        ${extraSummary}
+      `;
+    }
+
+    function applyLanguage(lang) {
+      currentLang = lang === 'en' ? 'en' : 'es';
+      document.documentElement.lang = currentLang;
+      document.title = t('docTitle');
+
+      if (langToggleBtn) {
+        langToggleBtn.textContent = t('langBtn');
+      }
+
+      document.querySelectorAll('[data-i18n]').forEach((el) => {
+        const key = el.getAttribute('data-i18n');
+        el.textContent = t(key);
+      });
+
+      document.querySelectorAll('[data-i18n-html]').forEach((el) => {
+        const key = el.getAttribute('data-i18n-html');
+        el.innerHTML = t(key);
+      });
+
+      document.querySelectorAll('[data-i18n-attr]').forEach((el) => {
+        const pairs = el.getAttribute('data-i18n-attr').split(',');
+        pairs.forEach((pair) => {
+          const [attr, key] = pair.split(':').map((s) => s.trim());
+          if (attr && key) el.setAttribute(attr, t(key));
+        });
+      });
+
+      setModalMode(currentMode, { preserveValues: true });
+
+      if (lastSubmittedPayload && successState && successState.classList.contains('visible')) {
+        renderSuccessSummary(lastSubmittedPayload);
+      }
+
+      try {
+        localStorage.setItem(LANG_STORAGE_KEY, currentLang);
+      } catch (_) {}
+    }
+
+    if (langToggleBtn) {
+      langToggleBtn.addEventListener('click', () => {
+        applyLanguage(currentLang === 'es' ? 'en' : 'es');
+      });
+    }
+
     // Desplazamiento reactivo al scroll en fondos móviles
     const motionHosts = document.querySelectorAll('.motion-bg-host');
     const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -1634,46 +2037,11 @@
 
     const prevBtn = document.getElementById('prevBtn');
     const nextBtn = document.getElementById('nextBtn');
-    if (prevBtn) {
-      prevBtn.addEventListener('click', () => {
-        updateSlide(current - 1);
-      });
-    }
-    if (nextBtn) {
-      nextBtn.addEventListener('click', () => {
-        updateSlide(current + 1);
-      });
-    }
+    if (prevBtn) prevBtn.addEventListener('click', () => updateSlide(current - 1));
+    if (nextBtn) nextBtn.addEventListener('click', () => updateSlide(current + 1));
 
     // URL de Google Apps Script conectada a Google Sheets (SOLO para cotizaciones)
     const GOOGLE_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbwJ0IqbEevCN2_q496dic1mjGPPalk_Gy6xkPuDZqo-yj88pRJWw9CIvPwbR8HREJ89/exec';
-
-    const modal = document.getElementById('contactModal');
-    const modalHeading = document.getElementById('modalHeading');
-    const modalTabs = document.querySelectorAll('.modal-tab');
-    const vacanciesPanel = document.getElementById('vacanciesPanel');
-    const form = document.getElementById('dsLeadForm');
-    const successState = document.getElementById('formSuccessState');
-    const summaryBox = document.getElementById('successSummaryBox');
-
-    const companyFieldGroup = document.getElementById('companyFieldGroup');
-    const companyLabel = document.getElementById('companyLabel');
-    const companyInput = document.getElementById('companyName');
-    const companyError = document.getElementById('companyError');
-
-    const vacancyFieldGroup = document.getElementById('vacancyFieldGroup');
-    const vacancySelect = document.getElementById('vacancySelect');
-
-    const serviceFieldGroup = document.getElementById('serviceFieldGroup');
-    const budgetFieldGroup = document.getElementById('budgetFieldGroup');
-    const serviceSelect = document.getElementById('serviceSelect');
-
-    const detailsLabel = document.getElementById('detailsLabel');
-    const projectDetails = document.getElementById('projectDetails');
-    const detailsError = document.getElementById('detailsError');
-    const submitFormBtn = document.getElementById('submitFormBtn');
-
-    let currentMode = 'cotizacion';
 
     function setModalMode(mode, options = {}) {
       currentMode = mode;
@@ -1685,7 +2053,7 @@
       });
 
       if (mode === 'vacantes') {
-        if (modalHeading) modalHeading.textContent = 'Vacantes Disponibles';
+        if (modalHeading) modalHeading.textContent = t('vacancies.title');
         if (vacanciesPanel) vacanciesPanel.classList.add('active');
         if (form) form.style.display = 'none';
       } else {
@@ -1696,60 +2064,58 @@
       }
 
       if (mode === 'cotizacion') {
-        if (modalHeading) modalHeading.textContent = 'Solicitud de Cotización';
+        if (modalHeading) modalHeading.textContent = t('modal.title.quote');
         if (companyFieldGroup) companyFieldGroup.style.display = 'flex';
-        if (companyLabel) companyLabel.textContent = 'Empresa / Organización *';
-        if (companyInput) companyInput.placeholder = 'Ej. Inversiones del Sur SpA';
-        if (companyError) companyError.textContent = 'Indica el nombre de tu empresa.';
+        if (companyLabel) companyLabel.textContent = t('form.companyLabel');
+        if (companyInput) companyInput.placeholder = t('form.companyPh');
+        if (companyError) companyError.textContent = t('form.companyErr');
 
         if (vacancyFieldGroup) vacancyFieldGroup.style.display = 'none';
         if (serviceFieldGroup) serviceFieldGroup.style.display = 'flex';
         if (budgetFieldGroup) budgetFieldGroup.style.display = 'flex';
 
-        if (detailsLabel) detailsLabel.textContent = 'Detalle de tu requerimiento *';
-        if (projectDetails) projectDetails.placeholder = 'Cuéntanos brevemente los objetivos, plazos o desafíos de tu organización...';
-        if (detailsError) detailsError.textContent = 'Describe brevemente tu consulta o requerimiento.';
-        if (submitFormBtn) submitFormBtn.textContent = 'Enviar Solicitud de Cotización';
+        if (detailsLabel) detailsLabel.textContent = t('form.detailsLabel');
+        if (projectDetails) projectDetails.placeholder = t('form.detailsPh');
+        if (detailsError) detailsError.textContent = t('form.detailsErr');
+        if (submitFormBtn) submitFormBtn.textContent = t('form.submitQuote');
       } else if (mode === 'contacto') {
-        if (modalHeading) modalHeading.textContent = 'Póngase en contacto con DS Consultores';
+        if (modalHeading) modalHeading.textContent = t('modal.title.contact');
         if (companyFieldGroup) companyFieldGroup.style.display = 'flex';
-        if (companyLabel) companyLabel.textContent = 'Empresa / Organización *';
-        if (companyInput) companyInput.placeholder = 'Ej. Inversiones del Sur SpA';
-        if (companyError) companyError.textContent = 'Indica el nombre de tu empresa.';
+        if (companyLabel) companyLabel.textContent = t('form.companyLabel');
+        if (companyInput) companyInput.placeholder = t('form.companyPh');
+        if (companyError) companyError.textContent = t('form.companyErr');
 
         if (vacancyFieldGroup) vacancyFieldGroup.style.display = 'none';
         if (serviceFieldGroup) serviceFieldGroup.style.display = 'none';
         if (budgetFieldGroup) budgetFieldGroup.style.display = 'none';
 
-        if (detailsLabel) detailsLabel.textContent = 'Detalle de tu requerimiento *';
-        if (projectDetails) projectDetails.placeholder = 'Cuéntanos brevemente los objetivos, plazos o desafíos de tu organización...';
-        if (detailsError) detailsError.textContent = 'Describe brevemente tu consulta o requerimiento.';
-        if (submitFormBtn) submitFormBtn.textContent = 'Enviar Mensaje';
+        if (detailsLabel) detailsLabel.textContent = t('form.detailsLabel');
+        if (projectDetails) projectDetails.placeholder = t('form.detailsPh');
+        if (detailsError) detailsError.textContent = t('form.detailsErr');
+        if (submitFormBtn) submitFormBtn.textContent = t('form.submitContact');
       } else if (mode === 'postulacion') {
-        if (modalHeading) modalHeading.textContent = 'Postulación a Vacante';
+        if (modalHeading) modalHeading.textContent = t('modal.title.app');
         if (companyFieldGroup) companyFieldGroup.style.display = 'flex';
-        if (companyLabel) companyLabel.textContent = 'Enlace LinkedIn o Portafolio *';
-        if (companyInput) companyInput.placeholder = 'Ej. https://www.linkedin.com/in/tu-perfil';
-        if (companyError) companyError.textContent = 'Indica tu enlace de LinkedIn o portafolio.';
+        if (companyLabel) companyLabel.textContent = t('form.linkedinLabel');
+        if (companyInput) companyInput.placeholder = t('form.linkedinPh');
+        if (companyError) companyError.textContent = t('form.linkedinErr');
 
         if (vacancyFieldGroup) vacancyFieldGroup.style.display = 'flex';
         if (serviceFieldGroup) serviceFieldGroup.style.display = 'none';
         if (budgetFieldGroup) budgetFieldGroup.style.display = 'none';
 
-        if (detailsLabel) detailsLabel.textContent = 'Experiencia relevante y disponibilidad *';
-        if (projectDetails) projectDetails.placeholder = 'Resume tu experiencia en el cargo, herramientas que dominas y disponibilidad...';
-        if (detailsError) detailsError.textContent = 'Cuéntanos brevemente tu experiencia y disponibilidad.';
-        if (submitFormBtn) submitFormBtn.textContent = 'Enviar Postulación';
+        if (detailsLabel) detailsLabel.textContent = t('form.appDetailsLabel');
+        if (projectDetails) projectDetails.placeholder = t('form.appDetailsPh');
+        if (detailsError) detailsError.textContent = t('form.appDetailsErr');
+        if (submitFormBtn) submitFormBtn.textContent = t('form.submitApp');
       }
 
-      if (options.service && serviceSelect) {
-        serviceSelect.value = options.service;
-      }
-      if (options.vacancy && vacancySelect) {
-        vacancySelect.value = options.vacancy;
-      }
+      if (options.service && serviceSelect) serviceSelect.value = options.service;
+      if (options.vacancy && vacancySelect) vacancySelect.value = options.vacancy;
 
-      clearValidationErrors();
+      if (!options.preserveValues) {
+        clearValidationErrors();
+      }
     }
 
     function openModal(mode = 'cotizacion', options = {}) {
@@ -1784,15 +2150,6 @@
       if (group) group.classList.add('has-error');
     }
 
-    function escapeHtml(value) {
-      return String(value ?? '')
-        .replace(/&/g, '&amp;')
-        .replace(/</g, '&lt;')
-        .replace(/>/g, '&gt;')
-        .replace(/"/g, '&quot;')
-        .replace(/'/g, '&#39;');
-    }
-
     function isValidAppsScriptUrl(url) {
       if (!url || typeof url !== 'string') return false;
       const trimmed = url.trim();
@@ -1810,9 +2167,7 @@
         method: 'POST',
         mode: 'no-cors',
         keepalive: true,
-        headers: {
-          'Content-Type': 'text/plain;charset=utf-8'
-        },
+        headers: { 'Content-Type': 'text/plain;charset=utf-8' },
         body: JSON.stringify(payload)
       });
     }
@@ -1847,6 +2202,7 @@
     if (doneSuccessBtn) {
       doneSuccessBtn.addEventListener('click', () => {
         if (form) form.reset();
+        lastSubmittedPayload = null;
         if (successState) successState.classList.remove('visible');
         closeModal();
       });
@@ -1859,12 +2215,9 @@
     }
 
     document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape' && modal && modal.classList.contains('open')) {
-        closeModal();
-      }
+      if (e.key === 'Escape' && modal && modal.classList.contains('open')) closeModal();
     });
 
-    // Validación y envío (Google Sheets se usa ÚNICAMENTE en cotizaciones)
     if (form) {
       form.addEventListener('submit', async (e) => {
         e.preventDefault();
@@ -1929,9 +2282,11 @@
         const selectedService = isCotizacion && serviceSelect ? serviceSelect.value : tipoLabel;
         const selectedVacancy = isPostulacion && vacancySelect ? vacancySelect.value : 'No aplica';
         const selectedBudget = isCotizacion && budgetRange && budgetRange.value ? budgetRange.value : 'No especificado';
-        const phoneValue = phoneInput && phoneInput.value.trim() ? phoneInput.value.trim() : 'No indicado';
+        const phoneValue = phoneInput && phoneInput.value.trim() ? phoneInput.value.trim() : t('summary.notSpecified');
 
         const payload = {
+          mode: currentMode,
+          idioma: currentLang,
           refCode,
           tipo: tipoLabel,
           nombre: fullName.value.trim(),
@@ -1948,7 +2303,7 @@
         const originalBtnText = submitFormBtn ? submitFormBtn.textContent : 'Enviar';
         if (submitFormBtn) {
           submitFormBtn.disabled = true;
-          submitFormBtn.textContent = 'Enviando...';
+          submitFormBtn.textContent = t('form.sending');
         }
 
         try {
@@ -1956,35 +2311,15 @@
             await sendQuoteToGoogleSheets(payload);
           }
 
-          let extraSummary = `<div><strong>Tipo de consulta:</strong> Contacto General</div>`;
-          if (isCotizacion) {
-            extraSummary = `
-              <div><strong>Servicio:</strong> ${escapeHtml(selectedService)}</div>
-              <div><strong>Presupuesto estimado:</strong> ${escapeHtml(selectedBudget)}</div>
-            `;
-          } else if (isPostulacion) {
-            extraSummary = `
-              <div><strong>Vacante:</strong> ${escapeHtml(selectedVacancy)}</div>
-              <div><strong>Perfil / LinkedIn:</strong> ${escapeHtml(payload.empresa)}</div>
-            `;
-          }
-
-          if (summaryBox) {
-            summaryBox.innerHTML = `
-              <div><strong>N° de seguimiento:</strong> ${escapeHtml(refCode)}</div>
-              <div><strong>Nombre:</strong> ${escapeHtml(payload.nombre)}</div>
-              <div><strong>Correo:</strong> ${escapeHtml(payload.correo)}</div>
-              <div><strong>Teléfono:</strong> ${escapeHtml(payload.telefono)}</div>
-              ${extraSummary}
-            `;
-          }
+          lastSubmittedPayload = payload;
+          renderSuccessSummary(payload);
 
           form.style.display = 'none';
           if (vacanciesPanel) vacanciesPanel.classList.remove('active');
           if (successState) successState.classList.add('visible');
         } catch (err) {
           console.error('Error al procesar el formulario:', err);
-          alert('No se pudo registrar la cotización en Google Sheets. Verifica la URL y los permisos de despliegue de Apps Script.');
+          alert(t('error.sheets'));
         } finally {
           if (submitFormBtn) {
             submitFormBtn.disabled = false;
@@ -1993,6 +2328,14 @@
         }
       });
     }
+
+    // Cargar idioma guardado (si existe)
+    try {
+      const savedLang = localStorage.getItem(LANG_STORAGE_KEY);
+      if (savedLang === 'en' || savedLang === 'es') {
+        applyLanguage(savedLang);
+      }
+    } catch (_) {}
   </script>
 </body>
 </html>
